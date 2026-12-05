@@ -1,0 +1,2547 @@
+Package: livox-sdk
+Version: 2.0.0
+Architecture: amd64
+Maintainer: Tomas Baca <tomas.baca@fel.cvut.cz>
+Filename: ./livox-sdk_2.0.0_amd64.deb
+Size: 742518
+MD5sum: fb77a6bdcf9799371ef4ab51fec81584
+SHA1: 91f04a3cb0b986495d7215f7c55ac714620233d6
+SHA256: bfaae31ae22d4746eb36ca8b03c0555f2b7aefb729c4d686e8e1a39363f8ac68
+Section: libs
+Priority: optional
+Homepage: https://github.com/ctu-mrs/livox_sdk/tree/0dc0bf21b7fc59311bb3a6a37c8f5f47ca8a8f51
+Description: Livox SDK library for Livox LiDARs
+Xb-Build-Date: Fri, 04 Dec 2026 20:31:08 +0000
+
+Package: livox-sdk
+Version: 2.0.0
+Architecture: arm64
+Maintainer: Tomas Baca <tomas.baca@fel.cvut.cz>
+Filename: ./livox-sdk_2.0.0_arm64.deb
+Size: 801652
+MD5sum: 66e8d7361855705903c3986edf10645d
+SHA1: a74fc5b268803708279fe6ea7608fa63815763dc
+SHA256: 62b2bfe8c690b7622241cf0ebc5f642ced24792a1e934f4562e035a029e11ed2
+Section: libs
+Priority: optional
+Homepage: https://github.com/ctu-mrs/livox_sdk/tree/0dc0bf21b7fc59311bb3a6a37c8f5f47ca8a8f51
+Description: Livox SDK library for Livox LiDARs
+Xb-Build-Date: Fri, 04 Dec 2026 21:05:21 +0000
+
+Package: livox-sdk2
+Version: 2.0.0
+Architecture: arm64
+Maintainer: Tomas Baca <tomas.baca@fel.cvut.cz>
+Filename: ./livox-sdk2_2.0.0_arm64.deb
+Size: 2339702
+MD5sum: c120f4a06b31741cb7ddc95bb00386a1
+SHA1: 7a126b9af3810ce44224fff8d6ab7d2ecdcb83b8
+SHA256: 7d79990f521309fe348cbce3bb99df9b3c01fa26ead51ca1445b05ad7c0c817e
+Section: libs
+Priority: optional
+Homepage: https://github.com/ctu-mrs/livox_sdk2/tree/432ea1994fbb7f8390224cd12907eaa07200b7e5
+Description: Livox SDK2 library for Livox LiDARs
+Xb-Build-Date: Fri, 04 Dec 2026 21:05:33 +0000
+
+Package: livox-sdk2
+Version: 2.0.0
+Architecture: amd64
+Maintainer: Tomas Baca <tomas.baca@fel.cvut.cz>
+Filename: ./livox-sdk2_2.0.0_amd64.deb
+Size: 2286956
+MD5sum: 4f06aeeb245bcafc8ca26a8ddcda27f8
+SHA1: d8dff8a09b121ab14c488d0a1736a86ed5a57461
+SHA256: d180fdb1eb9cfddf01de0b45594ea95052f03cde67e5a0f41fbee097f0cf8cbe
+Section: libs
+Priority: optional
+Homepage: https://github.com/ctu-mrs/livox_sdk2/tree/432ea1994fbb7f8390224cd12907eaa07200b7e5
+Description: Livox SDK2 library for Livox LiDARs
+Xb-Build-Date: Fri, 04 Dec 2026 20:31:36 +0000
+
+Package: mrs-bluez
+Version: 5.88
+Architecture: arm64
+Maintainer: Vojtech Vrba <vrba.vojtech@fel.cvut.cz>
+Depends: libc6, libdbus-1-3, libglib2.0-0, libjson-c5, libreadline8, libssl3t64, libudev1, kmod, udev, dbus
+Conflicts: bluez, bluez-obexd, bluez-hcidump, bluez-meshd, bluez-test-tools
+Replaces: bluez, bluez-obexd, bluez-hcidump, bluez-meshd, bluez-test-tools
+Provides: bluez (= 5.88), bluez-obexd (= 5.88), bluez-hcidump (= 5.88), bluez-meshd (= 5.88)
+Filename: ./mrs-bluez_5.88_arm64.deb
+Size: 7844556
+MD5sum: 08938aab13c2eb6c8eeedcd37b96319f
+SHA1: 1cd9d6450b20af7ec5597a984e9edf6e88f67965
+SHA256: 73c78c2cb18249afb58b0551aa14d114ee2095cb705cb5fa148adf504e46a50f
+Section: admin
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_bluetooth/tree/183d31d7ee73ca39b609cbb09cda864c77cab13c
+Description: Custom bluez build for MRS UAV system
+Xb-Build-Date: Fri, 04 Dec 2026 21:08:33 +0000
+
+Package: mrs-bluez
+Version: 5.88
+Architecture: amd64
+Maintainer: Vojtech Vrba <vrba.vojtech@fel.cvut.cz>
+Depends: libc6, libdbus-1-3, libglib2.0-0, libjson-c5, libreadline8, libssl3t64, libudev1, kmod, udev, dbus
+Conflicts: bluez, bluez-obexd, bluez-hcidump, bluez-meshd, bluez-test-tools
+Replaces: bluez, bluez-obexd, bluez-hcidump, bluez-meshd, bluez-test-tools
+Provides: bluez (= 5.88), bluez-obexd (= 5.88), bluez-hcidump (= 5.88), bluez-meshd (= 5.88)
+Filename: ./mrs-bluez_5.88_amd64.deb
+Size: 7884768
+MD5sum: b5b155e26a5d77140f224c6041a2ba10
+SHA1: 6e31e653e5b1787f6c5a81ce40d0823ab1f1bb91
+SHA256: 93e8eac6996bfb2f67484049e998521acf2caa815e18aa671717cad174338dfd
+Section: admin
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_bluetooth/tree/183d31d7ee73ca39b609cbb09cda864c77cab13c
+Description: Custom bluez build for MRS UAV system
+Xb-Build-Date: Fri, 04 Dec 2026 20:34:00 +0000
+
+Package: mrs-fpga-dev
+Version: 1.0.0
+Architecture: arm64
+Maintainer: Vojtech Vrba <vrba.vojtech@fel.cvut.cz>
+Depends: libc6, libstdc++6
+Filename: ./mrs-fpga-dev_1.0.0_arm64.deb
+Size: 51638
+MD5sum: 79ca4d3e9ff15bfaf774365ed9934d56
+SHA1: 4bd763a7970c2e71a87da0105235df942eb8d82e
+SHA256: 3827adabe29820d3dae65dc8bef6600b4ca1a8f9552dd293d11ac80da899b872
+Section: libdevel
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_fpga_toolkit/tree/80d630f51cdbdba69456ec08ca5a1df3f33110b3
+Description: C++ development library for AMD/Xilinx FPGA devices
+ Provides XDMA transport, a common AXI IP driver base, and several IP driver implementations.
+Xb-Build-Date: Fri, 04 Dec 2026 21:05:09 +0000
+
+Package: mrs-fpga-dev
+Version: 1.0.0
+Architecture: amd64
+Maintainer: Vojtech Vrba <vrba.vojtech@fel.cvut.cz>
+Depends: libc6, libstdc++6
+Filename: ./mrs-fpga-dev_1.0.0_amd64.deb
+Size: 56124
+MD5sum: 7191c3fadc8344424f1e5551eb1d3ad5
+SHA1: 0926087ae0e987d5aa6587ccd8a86dd4fa457853
+SHA256: 34549014c1f6404123e2efaa52ccfcd0341843c92e6a478c587d61424eec38fa
+Section: libdevel
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_fpga_toolkit/tree/80d630f51cdbdba69456ec08ca5a1df3f33110b3
+Description: C++ development library for AMD/Xilinx FPGA devices
+ Provides XDMA transport, a common AXI IP driver base, and several IP driver implementations.
+Xb-Build-Date: Fri, 04 Dec 2026 20:31:09 +0000
+
+Package: mrs-fpga-dkms
+Version: 2025.2-1
+Architecture: all
+Maintainer: Vojtech Vrba <vrba.vojtech@fel.cvut.cz>
+Depends: dkms (>= 2.1.0.0), linux-headers-generic-hwe-24.04, linux-headers-generic, udev, build-essential
+Filename: ./mrs-fpga-dkms_2025.2-1_all.deb
+Size: 49036
+MD5sum: f8062869f15632aa41e29e13a237c647
+SHA1: d36de1184d29e1059620d7309d355791475efc5b
+SHA256: 4b144ef91f618b21058b73ff427c8d0ee3795f333eea034dc63a1c229ab61c23
+Section: admin
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_fpga_toolkit/tree/80d630f51cdbdba69456ec08ca5a1df3f33110b3
+Description: Xilinx XDMA DKMS for MRS UAV system
+Xb-Build-Date: Fri, 04 Dec 2026 20:31:09 +0000
+
+Package: mrs-fpgactl
+Version: 1.0.0
+Architecture: arm64
+Maintainer: Vojtech Vrba <vrba.vojtech@fel.cvut.cz>
+Depends: mrs-fpga-dev (= 1.0.0), libc6, libstdc++6, kmod, coreutils, openfpgaloader
+Filename: ./mrs-fpgactl_1.0.0_arm64.deb
+Size: 182894
+MD5sum: 49502721aba07cd72110e9d0a01afbac
+SHA1: 70ebbaccc167511e30393b524a25914d0690d108
+SHA256: 80f6536c79efcee9183fc13d199fcbfedb30374c3df16c64f122b02287ceb47c
+Section: admin
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_fpga_toolkit/tree/80d630f51cdbdba69456ec08ca5a1df3f33110b3
+Description: Control utility for AMD/Xilinx FPGA devices
+ Provides PCIe link, XDMA driver and USB JTAG controls for FPGA configuration and management.
+Xb-Build-Date: Fri, 04 Dec 2026 21:05:09 +0000
+
+Package: mrs-fpgactl
+Version: 1.0.0
+Architecture: amd64
+Maintainer: Vojtech Vrba <vrba.vojtech@fel.cvut.cz>
+Depends: mrs-fpga-dev (= 1.0.0), libc6, libstdc++6, kmod, coreutils, openfpgaloader
+Filename: ./mrs-fpgactl_1.0.0_amd64.deb
+Size: 199342
+MD5sum: f0c698afbd69c30d1c74a253ee973e12
+SHA1: 7df3c4b80bc2df2df603ba0a7611c4817cc414c9
+SHA256: ab47e1e4c564e00e44a85b2f67b0117045ff1f68dfb394f78a2e3db2bac4a71e
+Section: admin
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_fpga_toolkit/tree/80d630f51cdbdba69456ec08ca5a1df3f33110b3
+Description: Control utility for AMD/Xilinx FPGA devices
+ Provides PCIe link, XDMA driver and USB JTAG controls for FPGA configuration and management.
+Xb-Build-Date: Fri, 04 Dec 2026 20:31:09 +0000
+
+Package: mrs-geographiclib-datasets
+Version: 1.0.1
+Architecture: all
+Maintainer: Tomas Baca <tomas.baca@fel.cvut.cz>
+Depends: geographiclib-tools
+Filename: ./mrs-geographiclib-datasets_1.0.1_all.deb
+Size: 16280128
+MD5sum: 22eccd68997354f0049eef916b674b67
+SHA1: fa74ba9dfcee7f8a95398921d01d074c2236eb47
+SHA256: a1750f5c5adb14fdb092b8ffd109a37ce81ee632e2dcc2e371b8b0ebb2c4c83b
+Homepage: https://github.com/ctu-mrs/mrs-geographiclib-datasets/tree/2e5776c7542deb4c8b3762891bc2d0ee245b8320
+Description: Supply for geographiclib datasets
+Xb-Build-Date: Fri, 04 Dec 2026 20:30:58 +0000
+
+Package: mrs-libsdbus-c++
+Version: 2.4.0
+Architecture: amd64
+Maintainer: Vojtech Vrba <vrba.vojtech@fel.cvut.cz>
+Depends: cmake, dbus-daemon, debhelper-compat, libexpat1-dev, libgmock-dev, libsystemd-dev, pkg-config
+Conflicts: libsdbus-c++-dev, libsdbus-c++1, libsdbus-c++-bin, libsdbus-c++-doc
+Replaces: libsdbus-c++-dev, libsdbus-c++1, libsdbus-c++-bin, libsdbus-c++-doc
+Provides: libsdbus-c++-dev (= 2.4.0), libsdbus-c++1 (= 2.4.0), libsdbus-c++-bin (= 2.4.0), libsdbus-c++-doc (= 2.4.0)
+Filename: ./mrs-libsdbus-c++_2.4.0_amd64.deb
+Size: 256610
+MD5sum: e255521f8696282b86579e40d0a6bcc6
+SHA1: 8511d4fb5e2b6c83e58df1290514087518fbcc80
+SHA256: 91969ab19736ebadedfc10e261ed51ab52fc05705a2621a71a7ecc67c90b77da
+Section: admin
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_bluetooth/tree/183d31d7ee73ca39b609cbb09cda864c77cab13c
+Description: Custom sdbus-cpp build for MRS UAV system
+Xb-Build-Date: Fri, 04 Dec 2026 20:34:08 +0000
+
+Package: mrs-libsdbus-c++
+Version: 2.4.0
+Architecture: arm64
+Maintainer: Vojtech Vrba <vrba.vojtech@fel.cvut.cz>
+Depends: cmake, dbus-daemon, debhelper-compat, libexpat1-dev, libgmock-dev, libsystemd-dev, pkg-config
+Conflicts: libsdbus-c++-dev, libsdbus-c++1, libsdbus-c++-bin, libsdbus-c++-doc
+Replaces: libsdbus-c++-dev, libsdbus-c++1, libsdbus-c++-bin, libsdbus-c++-doc
+Provides: libsdbus-c++-dev (= 2.4.0), libsdbus-c++1 (= 2.4.0), libsdbus-c++-bin (= 2.4.0), libsdbus-c++-doc (= 2.4.0)
+Filename: ./mrs-libsdbus-c++_2.4.0_arm64.deb
+Size: 238094
+MD5sum: 5270ed404aece6d3fbfd628243eef871
+SHA1: 5adc05981d3d111a9901272c0bcee5f014dc0a6d
+SHA256: 2175fd77d958168841af1f3affca23bfb752fcf89cacb7303cb9322777fa7f4e
+Section: admin
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_bluetooth/tree/183d31d7ee73ca39b609cbb09cda864c77cab13c
+Description: Custom sdbus-cpp build for MRS UAV system
+Xb-Build-Date: Fri, 04 Dec 2026 21:08:42 +0000
+
+Package: mrs-uav-bluetooth-service
+Version: 1.2.0
+Architecture: all
+Maintainer: Vojtech Vrba <vojtech.vrba@fel.cvut.cz>
+Depends: ros-jazzy-mrs-uav-bluetooth, mrs-bluez (>= 5.87), polkitd, systemd, python3
+Filename: ./mrs-uav-bluetooth-service_1.2.0_all.deb
+Size: 6056
+MD5sum: 93018bf019f7a178818dae6993511de4
+SHA1: f6ceeec89a9684f9eea86dfd65d2e87d4e6e84dc
+SHA256: 6605d881d9a43494af9f35fcb2dea4fd7abc6ab4377edc12cc13030042c9d5c2
+Homepage: https://github.com/ctu-mrs/mrs_uav_bluetooth/tree/183d31d7ee73ca39b609cbb09cda864c77cab13c
+Description: System service for ROS 2 MRS UAV Bluetooth service node.
+Xb-Build-Date: Fri, 04 Dec 2026 21:08:42 +0000
+
+Package: mrs-uav-shell-additions
+Version: 2.0.5
+Architecture: all
+Maintainer: Tomas Baca <tomas.baca@fel.cvut.cz>
+Filename: ./mrs-uav-shell-additions_2.0.5_all.deb
+Size: 5674
+MD5sum: 657d50532887b8f40fbace64dc7e5fdd
+SHA1: 664af9cf4b97b3cb28161c364937fe52de9f7411
+SHA256: df4b8a9ec1e6b79ceb660501bedc7afa1a8c3aa30326d6d639eac670958d0736
+Homepage: https://github.com/ctu-mrs/mrs_uav_shell_additions/tree/285acf76e560db6bf44a4b7edd21f6cea083d299
+Description: Set of shell-expanding binaries and configs for the MRS group.
+Xb-Build-Date: Fri, 04 Dec 2026 20:30:54 +0000
+
+Package: mrs-uav-usb-configurator
+Version: 2.0.0
+Architecture: all
+Maintainer: Daniel Hert <daniel.hert@fel.cvut.cz>
+Filename: ./mrs-uav-usb-configurator_2.0.0_all.deb
+Size: 1616
+MD5sum: d3b4df1655897318b55323a051d12737
+SHA1: 9ecc25d3cf426704cec4c0a585655c90c831ad2b
+SHA256: 5d1add75bfdcfd669b0a0c276a7737d4d1d90ecc9614fcd7583358dc061f5e3b
+Homepage: https://github.com/ctu-mrs/mrs_uav_usb_configurator/tree/015640dc24c0eea8b8f2fb033ad498f7ff856f80
+Description: Usb configurator
+Xb-Build-Date: Fri, 04 Dec 2026 20:30:49 +0000
+
+Package: mrs-uav-wifi-direct-support
+Version: 2.6.4
+Architecture: arm64
+Maintainer: Vojtech Vrba <vrba.vojtech@fel.cvut.cz>
+Depends: libc6 (>= 2.38), libdbus-1-3 (>= 1.9.14), libnl-3-200 (>= 3.2.21), libnl-genl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.4.0), libnuma1 (>= 2.0.11), libpcsclite1 (>= 1.0.0), libssl3t64 (>= 3.0.0), dkms, dpkg-dev, make, gcc, binutils, patch, kmod, util-linux,
+ libelf-dev, mokutil, openssl, initramfs-tools, linux-firmware, wireless-regdb,
+ iw, iproute2, systemd, polkitd, passwd,
+ wpasupplicant, linux-headers-raspi | linux-headers-generic
+Conflicts: libmsquic, libmsquic-debug
+Replaces: libmsquic, libmsquic-debug
+Provides: libmsquic (= 2.6.4)
+Filename: ./mrs-uav-wifi-direct-support_2.6.4_arm64.deb
+Size: 2902158
+MD5sum: 2612ad3389556ea0511b7b122f21988c
+SHA1: f28562f5e0370759524c476e3a8c993fa2edb545
+SHA256: c9d8925ece5b5e906574fd798b6f6117275900cfbe477f3c9046d904e64348fa
+Section: libs
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_wifi_direct/tree/cde876baa0797ec363933523201410a5eee5d853
+Description: Wi-Fi Direct and QUIC support for MRS UAV System
+Xb-Build-Date: Fri, 04 Dec 2026 21:06:40 +0000
+
+Package: mrs-uav-wifi-direct-support
+Version: 2.6.4
+Architecture: amd64
+Maintainer: Vojtech Vrba <vrba.vojtech@fel.cvut.cz>
+Depends: libc6 (>= 2.38), libdbus-1-3 (>= 1.9.14), libnl-3-200 (>= 3.2.21), libnl-genl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.4.0), libnuma1 (>= 2.0.11), libpcsclite1 (>= 1.0.0), libssl3t64 (>= 3.0.0), dkms, dpkg-dev, make, gcc, binutils, patch, kmod, util-linux,
+ libelf-dev, mokutil, openssl, initramfs-tools, linux-firmware, wireless-regdb,
+ iw, iproute2, systemd, polkitd, passwd,
+ wpasupplicant, linux-headers-generic-hwe-24.04 | linux-headers-generic
+Conflicts: libmsquic, libmsquic-debug
+Replaces: libmsquic, libmsquic-debug
+Provides: libmsquic (= 2.6.4)
+Filename: ./mrs-uav-wifi-direct-support_2.6.4_amd64.deb
+Size: 3047204
+MD5sum: 3054136af32defd3f202d039440e63c5
+SHA1: 133c9276805e307bc12bbc6fc924d5701ada73eb
+SHA256: 3417b9fc2fe587dd95282247b7e958444e15bb97420aefb10fd02909f3749134
+Section: libs
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_wifi_direct/tree/cde876baa0797ec363933523201410a5eee5d853
+Description: Wi-Fi Direct and QUIC support for MRS UAV System
+Xb-Build-Date: Fri, 04 Dec 2026 20:32:48 +0000
+
+Package: ros-jazzy-bluefox2
+Version: 2:0.0.0-0noble.20261129.220451~git.0cb5a1c.base.7d2ded47
+Architecture: amd64
+Maintainer: "ubuntu" <lennejak@fel.cvut.cz>
+Installed-Size: 26785
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libgomp1 (>= 4.2.1), libstdc++6 (>= 13.1), libusb-1.0-0 (>= 2:1.0.8), ros-jazzy-camera-info-manager, ros-jazzy-diagnostic-updater, ros-jazzy-image-proc, ros-jazzy-image-transport, ros-jazzy-rcl-interfaces, ros-jazzy-rclcpp, ros-jazzy-sensor-msgs
+Filename: ./ros-jazzy-bluefox2_0.0.0-0noble.20261129.220451~git.0cb5a1c.base.7d2ded47_amd64.deb
+Size: 6792606
+MD5sum: 88be232c5368e4e1f0d45d388e9419f4
+SHA1: 2ad9f3608b03cfcf27955f699e384dbc22f89328
+SHA256: e24a57c721e2466f4bc133b9bf09532a0f01c3bc41aa36f705d94a9ccf5d712e
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/bluefox2/tree/0cb5a1c82691b29cdbb3adc5556f5b15a8297949
+Description: TODO: Package description
+Xb-Build-Date: Sun, 29 Nov 2026 22:05:47 +0000
+
+Package: ros-jazzy-example-blob-detector
+Version: 2:2.0.0-0noble.20261128.231808~git.56b55a9.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 98
+Depends: python3-opencv, ros-jazzy-ament-cmake, ros-jazzy-ament-cmake-python, ros-jazzy-cv-bridge, ros-jazzy-rclpy
+Filename: ./ros-jazzy-example-blob-detector_2.0.0-0noble.20261128.231808~git.56b55a9.base.7d2ded47_amd64.deb
+Size: 13794
+MD5sum: ef410c8000369e1524a42a058d116322
+SHA1: e960ce5ba37c9c6e138940f9a5ab267d16b2ae3d
+SHA256: bc54978da93b4adadafad27d6573e8fdc250bebcd9982eefb02041a96c731529
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_computer_vision_examples/tree/56b55a99aec363cd04650f7e28ce636d9797bc0b
+Description: Example Blob Detector
+Xb-Build-Date: Sat, 28 Nov 2026 23:18:13 +0000
+
+Package: ros-jazzy-example-controller-plugin
+Version: 2:2.0.0-0noble.20261129.001643~git.238c34c.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 240
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-managers, ros-jazzy-pluginlib, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-example-controller-plugin_2.0.0-0noble.20261129.001643~git.238c34c.base.7d2ded47_amd64.deb
+Size: 66456
+MD5sum: b16282c3a40845e4b49d7f1fdf672f56
+SHA1: 4ae2837e5682f774d209f8354056edd2c6304416
+SHA256: 05db7bf86fee2edb9fc6cbe8684da8ac80319eaeb48bb8baf0a7fe1100cc84c9
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_core_examples/tree/238c34c81dc7c3fc9c5a154be8b571c1c7b3a498
+Description: Example MRS Controller Plugin
+Xb-Build-Date: Sun, 29 Nov 2026 00:16:56 +0000
+
+Package: ros-jazzy-example-edge-detector
+Version: 2:2.0.0-0noble.20261128.231816~git.56b55a9.base.7d2ded47
+Architecture: amd64
+Maintainer: "Matej Petrlik" <matej.petrlik@fel.cvut.cz>
+Installed-Size: 383
+Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-flann406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libopencv-dev, ros-jazzy-cv-bridge, ros-jazzy-image-geometry, ros-jazzy-image-transport, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-std-msgs, ros-jazzy-tf2-geometry-msgs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-example-edge-detector_2.0.0-0noble.20261128.231816~git.56b55a9.base.7d2ded47_amd64.deb
+Size: 110132
+MD5sum: eef139de190a77437341e2351a9125cd
+SHA1: aee8641cf9f350d680d68f0828d7f83fd90b7742
+SHA256: abba32f2edf7464b5a303e67a4323dee158f55b6808730fa5de91c6e7d28c968
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_computer_vision_examples/tree/56b55a99aec363cd04650f7e28ce636d9797bc0b
+Description: Example Edge Detector
+Xb-Build-Date: Sat, 28 Nov 2026 23:18:38 +0000
+
+Package: ros-jazzy-example-estimator-plugin
+Version: 2:2.0.0-0noble.20261129.001754~git.238c34c.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 133
+Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libeigen3-dev, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-managers, ros-jazzy-mrs-uav-state-estimators, ros-jazzy-pluginlib, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-example-estimator-plugin_2.0.0-0noble.20261129.001754~git.238c34c.base.7d2ded47_amd64.deb
+Size: 27918
+MD5sum: 3c9a9f32b9dee419c4d4a39d68992f18
+SHA1: 2725eb84e085345b80eb3834c5b328d870deac6f
+SHA256: 438d36bf3ac7c678346144170cc33837be3ff5285784623d2d6a00a6e0d8ec79
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_core_examples/tree/238c34c81dc7c3fc9c5a154be8b571c1c7b3a498
+Description: MRS Example Estimator Plugin
+Xb-Build-Date: Sun, 29 Nov 2026 00:18:19 +0000
+
+Package: ros-jazzy-example-plugin-manager
+Version: 2:2.0.0-0noble.20261129.001623~git.238c34c.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 466
+Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components
+Filename: ./ros-jazzy-example-plugin-manager_2.0.0-0noble.20261129.001623~git.238c34c.base.7d2ded47_amd64.deb
+Size: 144304
+MD5sum: 0cdffd2a9f1b6eacd0f7ffed4184ad90
+SHA1: 30eea7143d51d8918adac77a30562bc2f84e14e0
+SHA256: 2604c43b0081fe9fdeec066bddd24b388e861692bfb0e9ddb29a0c496d97771e
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_core_examples/tree/238c34c81dc7c3fc9c5a154be8b571c1c7b3a498
+Description: Example MRS Plugin Manager
+Xb-Build-Date: Sun, 29 Nov 2026 00:16:41 +0000
+
+Package: ros-jazzy-example-plugins
+Version: 2:2.0.0-0noble.20261129.001821~git.238c34c.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 177
+Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-example-plugin-manager, ros-jazzy-mrs-lib, ros-jazzy-mrs-uav-testing, ros-jazzy-pluginlib, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-example-plugins_2.0.0-0noble.20261129.001821~git.238c34c.base.7d2ded47_amd64.deb
+Size: 48504
+MD5sum: e6d96b967d337fe4e3a74d90df4e4adc
+SHA1: 907bae26b0bcd28a5d6184f37d4a2869f3cb0634
+SHA256: 06e5a5e374ec76437c540ba4c76cbf89b45ab869c0cb24cbb219c8758b925ea3
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_core_examples/tree/238c34c81dc7c3fc9c5a154be8b571c1c7b3a498
+Description: Example Plugins
+Xb-Build-Date: Sun, 29 Nov 2026 00:18:30 +0000
+
+Package: ros-jazzy-example-sweeping-generator
+Version: 2:2.0.0-0noble.20261129.001658~git.238c34c.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 100
+Depends: ros-jazzy-ament-cmake, ros-jazzy-ament-cmake-python, ros-jazzy-rclpy
+Filename: ./ros-jazzy-example-sweeping-generator_2.0.0-0noble.20261129.001658~git.238c34c.base.7d2ded47_amd64.deb
+Size: 13364
+MD5sum: 6d0b1ba0fe5a9ee5f3fd64682c54c145
+SHA1: 10fa1917d4a7cb676e94c88e49d002a6030ee5b9
+SHA256: 86ae358c9a86d4f9ff9591b137e0ce52f34505b6569da33a09ead740b12d4546
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_core_examples/tree/238c34c81dc7c3fc9c5a154be8b571c1c7b3a498
+Description: Example Sweeping Generator
+Xb-Build-Date: Sun, 29 Nov 2026 00:17:00 +0000
+
+Package: ros-jazzy-example-tracker-plugin
+Version: 2:2.0.0-0noble.20261129.001702~git.238c34c.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 245
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-managers, ros-jazzy-pluginlib, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-example-tracker-plugin_2.0.0-0noble.20261129.001702~git.238c34c.base.7d2ded47_amd64.deb
+Size: 67276
+MD5sum: 196ca05b1fbd03890ef17e73773a8975
+SHA1: 00f4a2bd837567dfb20c772c1b4a40b03aece966
+SHA256: 3c374027cb11f2d9e9bce769258e4b011a59000eafd7e122f2d610646e5f2165
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_core_examples/tree/238c34c81dc7c3fc9c5a154be8b571c1c7b3a498
+Description: Example MRS Tracker Plugin
+Xb-Build-Date: Sun, 29 Nov 2026 00:17:15 +0000
+
+Package: ros-jazzy-example-waypoint-flier
+Version: 2:2.0.0-0noble.20261129.001717~git.238c34c.base.7d2ded47
+Architecture: amd64
+Maintainer: "Matej Petrlik" <matej.petrlik@fel.cvut.cz>
+Installed-Size: 1178
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-testing, ros-jazzy-nav-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-example-waypoint-flier_2.0.0-0noble.20261129.001717~git.238c34c.base.7d2ded47_amd64.deb
+Size: 256440
+MD5sum: 4cfb3248f399e1c7378d89cfb3a46bc1
+SHA1: 9eeb9b1c204bdac530fe48098ab4e26d86d6c67c
+SHA256: 6c46db738f5cf80d5282c097c8e78af1637d991a163bffddae5f7ccedc0b92c9
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_core_examples/tree/238c34c81dc7c3fc9c5a154be8b571c1c7b3a498
+Description: Example Waypoint Flier
+Xb-Build-Date: Sun, 29 Nov 2026 00:17:51 +0000
+
+Package: ros-jazzy-example-waypoint-flier-native
+Version: 2:2.0.0-0noble.20261129.001603~git.238c34c.base.7d2ded47
+Architecture: amd64
+Maintainer: "klaxalk" <tomas.baca@fel.cvut.cz>
+Installed-Size: 612
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-msgs, ros-jazzy-nav-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components
+Filename: ./ros-jazzy-example-waypoint-flier-native_2.0.0-0noble.20261129.001603~git.238c34c.base.7d2ded47_amd64.deb
+Size: 134584
+MD5sum: 8483f688dd9edb579393850d041f32b0
+SHA1: 500708aa267ab039d5aea644c0dd98188a1da4d2
+SHA256: af626be4bd38b981b25e441f5911f6efa4d60c23a397a6b371c890f0c711c82f
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_core_examples/tree/238c34c81dc7c3fc9c5a154be8b571c1c7b3a498
+Description: Example Waypoint Flier Native
+Xb-Build-Date: Sun, 29 Nov 2026 00:16:21 +0000
+
+Package: ros-jazzy-flame
+Version: 2:2.0.0-0noble.20261128.222110~git.7d655d4.base.ee22276b
+Architecture: arm64
+Maintainer: "W. Nicholas Greene" <wng@csail.mit.edu>
+Installed-Size: 1190
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1), libboost-all-dev
+Filename: ./ros-jazzy-flame_2.0.0-0noble.20261128.222110~git.7d655d4.base.ee22276b_arm64.deb
+Size: 336142
+MD5sum: 7725bf4992c21f660352c8cb7e7ae16e
+SHA1: 861a4cd0ceeaf3d9c812e044ab80ac9a54a16538
+SHA256: bf3fb5dbeff175c076c0157eb5793e36e2927af532d3a2089d0203e44e5268d9
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/flame/tree/7d655d4112b8dd0d550e89d8bb1ba99ab6159f28
+Description: A lightweight method for dense online monocular depth estimation.
+Xb-Build-Date: Sat, 28 Nov 2026 22:22:21 +0000
+
+Package: ros-jazzy-flame
+Version: 2:2.0.0-0noble.20261129.220446~git.7d655d4.base.7d2ded47
+Architecture: amd64
+Maintainer: "W. Nicholas Greene" <wng@csail.mit.edu>
+Installed-Size: 1258
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1), libboost-all-dev
+Filename: ./ros-jazzy-flame_2.0.0-0noble.20261129.220446~git.7d655d4.base.7d2ded47_amd64.deb
+Size: 355308
+MD5sum: 82d00bfc6d00d9f606efd29453b9c305
+SHA1: e56f974d30ad8d602777ba7d665257a70dca519b
+SHA256: d25a1243eb358317df89958e4ed562cd76dc55fe41580754821d9c0730e4f85a
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/flame/tree/7d655d4112b8dd0d550e89d8bb1ba99ab6159f28
+Description: A lightweight method for dense online monocular depth estimation.
+Xb-Build-Date: Sun, 29 Nov 2026 22:05:35 +0000
+
+Package: ros-jazzy-flame-ros
+Version: 2:0.0.0-0noble.20261128.231349~git.6ebca58.base.7d2ded47
+Architecture: amd64
+Maintainer: "ubuntu" <ubuntu@todo.todo>
+Installed-Size: 940
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libgomp1 (>= 6), libopencv-calib3d406t64 (>= 4.6.0+dfsg), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libpcl-common1.14 (>= 1.14.0+dfsg), libpcl-filters1.14 (>= 1.14.0+dfsg), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, libpcl-dev, ros-jazzy-ament-cmake, ros-jazzy-cv-bridge, ros-jazzy-flame, ros-jazzy-flame-ros-msgs, ros-jazzy-geometry-msgs, ros-jazzy-image-transport, ros-jazzy-mrs-lib, ros-jazzy-nav-msgs, ros-jazzy-pcl-conversions, ros-jazzy-pcl-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-sophus, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-flame-ros_0.0.0-0noble.20261128.231349~git.6ebca58.base.7d2ded47_amd64.deb
+Size: 266196
+MD5sum: d2bd84c05939bbce7b0640f6cf66a6ab
+SHA1: 98f84284429a289139014b916753afd3b1aa63b7
+SHA256: 51fd4cb5ba65929ec2be485821060032b8093c9f91dde015789e599b6c2cd837
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/flame_ros/tree/6ebca58bda23e86309d312fa9164e77adc2015b6
+Description: TODO: Package description
+Xb-Build-Date: Sat, 28 Nov 2026 23:15:03 +0000
+
+Package: ros-jazzy-flame-ros-msgs
+Version: 2:0.0.0-0noble.20261128.224423~git.11bffeb.base.7d2ded47
+Architecture: amd64
+Maintainer: "ubuntu" <ubuntu@todo.todo>
+Installed-Size: 896
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 5.2), ros-jazzy-fastcdr, ros-jazzy-pcl-msgs, ros-jazzy-rosidl-default-runtime, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-flame-ros-msgs_0.0.0-0noble.20261128.224423~git.11bffeb.base.7d2ded47_amd64.deb
+Size: 73840
+MD5sum: 6f9e0b65dc7f5b93cff0214fc7c9cc68
+SHA1: c2fb08d009419209335ccd8b4c947f7df6c45c1c
+SHA256: 8a07a1f47fdb3093adea287b0a56f10c6ffd3af7ea07c792283d066f8223ed09
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/flame_ros_msgs/tree/11bffeb4818c157c01ca1c30cde8f4d993fc30d9
+Description: TODO: Package description
+Xb-Build-Date: Sat, 28 Nov 2026 22:44:49 +0000
+
+Package: ros-jazzy-libcamera-ros
+Version: 2:0.2.0-0noble.20261204.203107~on.push.build.git.716b3ee.base.10bdf6ad
+Architecture: amd64
+Maintainer: "Vojtech Spurny" <vojtech.spurny@fel.cvut.cz>
+Installed-Size: 5296
+Depends: libc6 (>= 2.38), libegl1, libgcc-s1 (>= 3.3.1), libgles2, libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), libyaml-0-2, git, libssl-dev, libudev-dev, libyaml-dev, openssl, python3-jinja2, python3-ply, python3-yaml
+Filename: ./ros-jazzy-libcamera-ros_0.2.0-0noble.20261204.203107~on.push.build.git.716b3ee.base.10bdf6ad_amd64.deb
+Size: 1040248
+MD5sum: 5196e6a459bb326ab4bc633e226be2a4
+SHA1: b998569fc4eb9177a2f4e2b4d70571f434732382
+SHA256: c679a85a308c7f5ba5a37e5cd03b6a0155eb29c8d65d8c0fdf75059712c31b19
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/libcamera_ros/tree/716b3eeb67cfdd6f3011fe6a9561c28c3a39a484
+Description: ROS wrapper around the raspberrypi/libcamera library.
+Xb-Build-Date: Fri, 04 Dec 2026 20:33:03 +0000
+
+Package: ros-jazzy-libcamera-ros
+Version: 2:0.2.0-0noble.20261204.210538~on.push.build.git.716b3ee.base.e0a1a445
+Architecture: arm64
+Maintainer: "Vojtech Spurny" <vojtech.spurny@fel.cvut.cz>
+Installed-Size: 5353
+Depends: libc6 (>= 2.38), libegl1, libgcc-s1 (>= 4.2), libgles2, libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), libyaml-0-2, git, libssl-dev, libudev-dev, libyaml-dev, openssl, python3-jinja2, python3-ply, python3-yaml
+Filename: ./ros-jazzy-libcamera-ros_0.2.0-0noble.20261204.210538~on.push.build.git.716b3ee.base.e0a1a445_arm64.deb
+Size: 995280
+MD5sum: 9be6b9222e545795327b76f5259c4b4b
+SHA1: 3481a81147c67085ec1e3fb818baceda9e02f70a
+SHA256: 22c8f28770dec45388f0048616f505f398c9045fd0b25e1ec79c916b07969c45
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/libcamera_ros/tree/716b3eeb67cfdd6f3011fe6a9561c28c3a39a484
+Description: ROS wrapper around the raspberrypi/libcamera library.
+Xb-Build-Date: Fri, 04 Dec 2026 21:07:23 +0000
+
+Package: ros-jazzy-libcamera-ros-driver
+Version: 2:0.1.0-0noble.20260115.152556~git.571a7c7.base.eef0bbd9
+Architecture: arm64
+Maintainer: Vojtech Spurny <vojtech.spurny@fel.cvut.cz>
+Installed-Size: 552
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-libcamera-ros, ros-jazzy-camera-info-manager, ros-jazzy-image-transport, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-libcamera-ros-driver_0.1.0-0noble.20260115.152556~git.571a7c7.base.eef0bbd9_arm64.deb
+Size: 130534
+MD5sum: 807db76e6fdb9fcc069b3875ca8966ee
+SHA1: 0d607d2ba1e38477e1c5dab41538ae6d71408a2c
+SHA256: 832131f31327d5c81278b45f98c102d30efe3c3e9aedc6de6592076011fdcf0e
+Section: misc
+Priority: optional
+Description: Package for libcamera supported cameras (V4L2, Raspberry Pi Camera Modules) for ROS
+
+Package: ros-jazzy-libcamera-ros-driver
+Version: 2:0.1.0-0noble.20261128.231402~git.7561354.base.7d2ded47
+Architecture: amd64
+Maintainer: "Vojtech Spurny" <vojtech.spurny@fel.cvut.cz>
+Installed-Size: 652
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 4.3), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-libcamera-ros, ros-jazzy-camera-info-manager, ros-jazzy-image-transport, ros-jazzy-mrs-lib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-libcamera-ros-driver_0.1.0-0noble.20261128.231402~git.7561354.base.7d2ded47_amd64.deb
+Size: 203100
+MD5sum: e4068cf16f7fafb8eb26cd8c8d1caf4a
+SHA1: ebc011bbc86ea789633b5a6dce842c4920181dca
+SHA256: eaed75c5f4c85301cd4a4c5e397809bbac01322c706097fc083077931be12c2a
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/libcamera_ros_driver/tree/7561354be28813632538d184c8e7d1ed99a1ea8e
+Description: Package for libcamera supported cameras (V4L2, Raspberry Pi Camera Modules) for ROS
+Xb-Build-Date: Sat, 28 Nov 2026 23:14:36 +0000
+
+Package: ros-jazzy-libmavconn
+Version: 2:2.14.0-0noble.20261128.223115~git.c655e63.base.ee22276b
+Architecture: arm64
+Maintainer: "Vladimir Ermakov" <vooon341@gmail.com>
+Installed-Size: 428
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libasio-dev, libconsole-bridge-dev, ros-jazzy-mavlink
+Filename: ./ros-jazzy-libmavconn_2.14.0-0noble.20261128.223115~git.c655e63.base.ee22276b_arm64.deb
+Size: 108340
+MD5sum: 4869eccac206fe7cec0ec59cd096fba1
+SHA1: 5bedf3885e3a0a1b18320fe35896bc3c07ed6c3d
+SHA256: b14beafe2dfc649689278516fb4e3c053c299b4c735c1ae44e86efc805966eae
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mavros/tree/c655e6343ec81687d51e7185bcba7a651e361fcd
+Description: MAVLink communication library.
+ This library provide unified connection handling classes and URL to connection object mapper. This library can be used in standalone programs.
+Xb-Build-Date: Sat, 28 Nov 2026 22:31:59 +0000
+
+Package: ros-jazzy-libmavconn
+Version: 2:2.14.0-0noble.20261129.220342~git.c655e63.base.7d2ded47
+Architecture: amd64
+Maintainer: "Vladimir Ermakov" <vooon341@gmail.com>
+Installed-Size: 428
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libasio-dev, libconsole-bridge-dev, ros-jazzy-mavlink
+Filename: ./ros-jazzy-libmavconn_2.14.0-0noble.20261129.220342~git.c655e63.base.7d2ded47_amd64.deb
+Size: 111746
+MD5sum: f0d74d377f5b41a3ff3b63b6297fc613
+SHA1: 3dc51a83092d665a6cd1ecb5915be000232bf5cd
+SHA256: 0752c861d5341804b01cc1386bca414a833e772be554ef2e57f959f2cb7fb7cf
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mavros/tree/c655e6343ec81687d51e7185bcba7a651e361fcd
+Description: MAVLink communication library.
+ This library provide unified connection handling classes and URL to connection object mapper. This library can be used in standalone programs.
+Xb-Build-Date: Sun, 29 Nov 2026 22:04:04 +0000
+
+Package: ros-jazzy-livox-ros-driver2
+Version: 2:1.0.0-0noble.20251104.153223~git.f16e10a.base.f584d0c7
+Architecture: arm64
+Maintainer: feng <dev@livoxtech.com>
+Installed-Size: 1619
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 13.1), ros-jazzy-fastcdr, git, libapr1-dev, libaprutil1-dev, libpcl-dev, livox-sdk2, ros-jazzy-pcl-conversions, ros-jazzy-rcl-interfaces, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rcutils, ros-jazzy-rosbag2, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-livox-ros-driver2_1.0.0-0noble.20251104.153223~git.f16e10a.base.f584d0c7_arm64.deb
+Size: 183592
+MD5sum: 3fcf90a198faa7ca4b0655e3fd9e82e0
+SHA1: 20af4d79a8dbffa56f895456cda4f5bab0ab1eaa
+SHA256: 41048e0385732d16b53cb226e38b69295d5b6b4c05d6c096ac538b4e5f83467f
+Section: misc
+Priority: optional
+Description: The ROS device driver for Livox 3D LiDARs, for ROS2
+
+Package: ros-jazzy-livox-ros-driver2
+Version: 2:2.0.0-0noble.20261128.231355~git.9a18d9a.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 1267
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-fastcdr, git, libapr1-dev, libaprutil1-dev, libpcl-dev, livox-sdk2, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-pcl-conversions, ros-jazzy-pcl-ros, ros-jazzy-rcl-interfaces, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rcutils, ros-jazzy-rosbag2, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-livox-ros-driver2_2.0.0-0noble.20261128.231355~git.9a18d9a.base.7d2ded47_amd64.deb
+Size: 246284
+MD5sum: c1c2ca4f2f47f295fccb6164241f2af7
+SHA1: c0150e5f290b2fb32f9b06bcd88630365763d004
+SHA256: 7cf2e80f58e8d7d63ce1e3c5f56d48dd9116ace192ea92bdb9600cca58a6e397
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/livox_ros_driver2/tree/9a18d9a04381a769c230f2fcd8df075774b1ac0b
+Description: The ROS device driver for Livox 3D LiDARs, for ROS2
+Xb-Build-Date: Sat, 28 Nov 2026 23:14:44 +0000
+
+Package: ros-jazzy-mavros
+Version: 2:2.14.0-0noble.20261128.223213~git.c655e63.base.ee22276b
+Architecture: arm64
+Maintainer: "Vladimir Ermakov" <vooon341@gmail.com>
+Installed-Size: 9783
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libgeographiclib26 (>= 1.46), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), geographiclib-tools, libconsole-bridge-dev, libeigen3-dev, libgeographiclib-dev, python3-click, ros-jazzy-diagnostic-msgs, ros-jazzy-diagnostic-updater, ros-jazzy-eigen-stl-containers, ros-jazzy-eigen3-cmake-module, ros-jazzy-geographic-msgs, ros-jazzy-geometry-msgs, ros-jazzy-libmavconn, ros-jazzy-mavlink, ros-jazzy-mavros-msgs, ros-jazzy-message-filters, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclpy, ros-jazzy-rcpputils, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-eigen, ros-jazzy-tf2-ros, ros-jazzy-trajectory-msgs
+Filename: ./ros-jazzy-mavros_2.14.0-0noble.20261128.223213~git.c655e63.base.ee22276b_arm64.deb
+Size: 1516786
+MD5sum: a923d60ec6b5c22f27c82b3da6a7fcaf
+SHA1: 7f9456eb852e92425345173363ba060cb12cd8ee
+SHA256: 9a7a9594e84c3896bc2af3b89fab5131dea7588f47bdfb0ed4d39da801ca7f74
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mavros/tree/c655e6343ec81687d51e7185bcba7a651e361fcd
+Description: MAVROS -- MAVLink extendable communication node for ROS with proxy for Ground Control Station.
+Xb-Build-Date: Sat, 28 Nov 2026 22:46:58 +0000
+
+Package: ros-jazzy-mavros
+Version: 2:2.14.0-0noble.20261129.220930~git.c655e63.base.7d2ded47
+Architecture: amd64
+Maintainer: "Vladimir Ermakov" <vooon341@gmail.com>
+Installed-Size: 9812
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libgeographiclib26 (>= 1.46), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), geographiclib-tools, libconsole-bridge-dev, libeigen3-dev, libgeographiclib-dev, python3-click, ros-jazzy-diagnostic-msgs, ros-jazzy-diagnostic-updater, ros-jazzy-eigen-stl-containers, ros-jazzy-eigen3-cmake-module, ros-jazzy-geographic-msgs, ros-jazzy-geometry-msgs, ros-jazzy-libmavconn, ros-jazzy-mavlink, ros-jazzy-mavros-msgs, ros-jazzy-message-filters, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclpy, ros-jazzy-rcpputils, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-eigen, ros-jazzy-tf2-ros, ros-jazzy-trajectory-msgs
+Filename: ./ros-jazzy-mavros_2.14.0-0noble.20261129.220930~git.c655e63.base.7d2ded47_amd64.deb
+Size: 1626812
+MD5sum: 3890898974b8b5828de5937ca168122c
+SHA1: 66a28bd471de38016c57ad54b291e9a1574473ad
+SHA256: 2b226066514f58185b87709b4d03567009672ae1b54ebd22f6dc0e4b48ddf902
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mavros/tree/c655e6343ec81687d51e7185bcba7a651e361fcd
+Description: MAVROS -- MAVLink extendable communication node for ROS with proxy for Ground Control Station.
+Xb-Build-Date: Sun, 29 Nov 2026 22:15:33 +0000
+
+Package: ros-jazzy-mavros-examples
+Version: 2:2.14.0-0noble.20261128.224704~git.c655e63.base.ee22276b
+Architecture: arm64
+Maintainer: "Haroon Rasheed" <haroon300@hotmail.com>
+Installed-Size: 112
+Depends: ros-jazzy-eigen3-cmake-module, ros-jazzy-geometry-msgs, ros-jazzy-mavros, ros-jazzy-mavros-msgs, ros-jazzy-rclpy, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-trajectory-msgs
+Filename: ./ros-jazzy-mavros-examples_2.14.0-0noble.20261128.224704~git.c655e63.base.ee22276b_arm64.deb
+Size: 12904
+MD5sum: 59185f4666e2377e997910883e26eb8d
+SHA1: 0766f7e23b4fc4876444ee1b8e47b5a323faa590
+SHA256: bf1c00458638aa5d8e3c9285bc9f0bfca363afbed0d116457fcfe5de7b811f5d
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mavros/tree/c655e6343ec81687d51e7185bcba7a651e361fcd
+Description: Example scripts demonstrating MAVROS usage
+Xb-Build-Date: Sat, 28 Nov 2026 22:47:10 +0000
+
+Package: ros-jazzy-mavros-examples
+Version: 2:2.14.0-0noble.20261129.221539~git.c655e63.base.7d2ded47
+Architecture: amd64
+Maintainer: "Haroon Rasheed" <haroon300@hotmail.com>
+Installed-Size: 112
+Depends: ros-jazzy-eigen3-cmake-module, ros-jazzy-geometry-msgs, ros-jazzy-mavros, ros-jazzy-mavros-msgs, ros-jazzy-rclpy, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-trajectory-msgs
+Filename: ./ros-jazzy-mavros-examples_2.14.0-0noble.20261129.221539~git.c655e63.base.7d2ded47_amd64.deb
+Size: 12922
+MD5sum: 78672a3603e044cf9c8bc833648cf5ad
+SHA1: efd4397067d134131f0b862e761e42fbb880d23f
+SHA256: 1852c0f1b262b194ad461637f756f22a54c231eaffed3a99c5ca08d3b3cf2247
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mavros/tree/c655e6343ec81687d51e7185bcba7a651e361fcd
+Description: Example scripts demonstrating MAVROS usage
+Xb-Build-Date: Sun, 29 Nov 2026 22:15:46 +0000
+
+Package: ros-jazzy-mavros-extras
+Version: 2:2.14.0-0noble.20261128.224713~git.c655e63.base.ee22276b
+Architecture: arm64
+Maintainer: "Vladimir Ermakov" <vooon341@gmail.com>
+Installed-Size: 12853
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), geographiclib-tools, libeigen3-dev, libgeographiclib-dev, libyaml-cpp-dev, ros-jazzy-diagnostic-msgs, ros-jazzy-diagnostic-updater, ros-jazzy-eigen-stl-containers, ros-jazzy-eigen3-cmake-module, ros-jazzy-geographic-msgs, ros-jazzy-geometry-msgs, ros-jazzy-libmavconn, ros-jazzy-mavlink, ros-jazzy-mavros, ros-jazzy-mavros-msgs, ros-jazzy-message-filters, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rcpputils, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-eigen, ros-jazzy-tf2-ros, ros-jazzy-trajectory-msgs, ros-jazzy-urdf, ros-jazzy-visualization-msgs, ros-jazzy-yaml-cpp-vendor
+Filename: ./ros-jazzy-mavros-extras_2.14.0-0noble.20261128.224713~git.c655e63.base.ee22276b_arm64.deb
+Size: 1552358
+MD5sum: 24b9bf9c012aa1b02f54e56c16573a0d
+SHA1: df31b04a315812236ca4fcebb7d537e0ebc531d0
+SHA256: b3503918c9bc044c3172c11150ea1f31780e986865a25a8f752f4aac895a0400
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mavros/tree/c655e6343ec81687d51e7185bcba7a651e361fcd
+Description: Extra nodes and plugins for MAVROS.
+Xb-Build-Date: Sat, 28 Nov 2026 23:05:04 +0000
+
+Package: ros-jazzy-mavros-extras
+Version: 2:2.14.0-0noble.20261129.221549~git.c655e63.base.7d2ded47
+Architecture: amd64
+Maintainer: "Vladimir Ermakov" <vooon341@gmail.com>
+Installed-Size: 12787
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.4), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), geographiclib-tools, libeigen3-dev, libgeographiclib-dev, libyaml-cpp-dev, ros-jazzy-diagnostic-msgs, ros-jazzy-diagnostic-updater, ros-jazzy-eigen-stl-containers, ros-jazzy-eigen3-cmake-module, ros-jazzy-geographic-msgs, ros-jazzy-geometry-msgs, ros-jazzy-libmavconn, ros-jazzy-mavlink, ros-jazzy-mavros, ros-jazzy-mavros-msgs, ros-jazzy-message-filters, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rcpputils, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-eigen, ros-jazzy-tf2-ros, ros-jazzy-trajectory-msgs, ros-jazzy-urdf, ros-jazzy-visualization-msgs, ros-jazzy-yaml-cpp-vendor
+Filename: ./ros-jazzy-mavros-extras_2.14.0-0noble.20261129.221549~git.c655e63.base.7d2ded47_amd64.deb
+Size: 1675316
+MD5sum: 7aa8994fbd0de254b7863b6f2465275c
+SHA1: 9fad610a6de4a51656ab49c21f0b5a3baa22ef12
+SHA256: c6436d345aa2f2daf2e3b44546cbd22a12b577e4e23b2ab9f95ab50173b294f1
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mavros/tree/c655e6343ec81687d51e7185bcba7a651e361fcd
+Description: Extra nodes and plugins for MAVROS.
+Xb-Build-Date: Sun, 29 Nov 2026 22:23:01 +0000
+
+Package: ros-jazzy-mavros-msgs
+Version: 2:2.14.0-0noble.20261128.222107~git.c655e63.base.ee22276b
+Architecture: arm64
+Maintainer: "Vladimir Ermakov" <vooon341@gmail.com>
+Installed-Size: 33230
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 11), ros-jazzy-fastcdr, ros-jazzy-geographic-msgs, ros-jazzy-geometry-msgs, ros-jazzy-rcl-interfaces, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs
+Filename: ./ros-jazzy-mavros-msgs_2.14.0-0noble.20261128.222107~git.c655e63.base.ee22276b_arm64.deb
+Size: 1896232
+MD5sum: 12e9c2bd4c375e1e2669ee83e02c09f7
+SHA1: f998761cfaf7404df2795aef06a068528317f840
+SHA256: 2d7b0804ec2b495003f6736e9d81d24694c0700191c5804b0e3554d63803da03
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mavros/tree/c655e6343ec81687d51e7185bcba7a651e361fcd
+Description: Messages for MAVROS.
+Xb-Build-Date: Sat, 28 Nov 2026 22:30:52 +0000
+
+Package: ros-jazzy-mavros-msgs
+Version: 2:2.14.0-0noble.20261129.220413~git.c655e63.base.7d2ded47
+Architecture: amd64
+Maintainer: "Vladimir Ermakov" <vooon341@gmail.com>
+Installed-Size: 32306
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 11), ros-jazzy-fastcdr, ros-jazzy-geographic-msgs, ros-jazzy-geometry-msgs, ros-jazzy-rcl-interfaces, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs
+Filename: ./ros-jazzy-mavros-msgs_2.14.0-0noble.20261129.220413~git.c655e63.base.7d2ded47_amd64.deb
+Size: 1897358
+MD5sum: ca03e646c664ba82310602dcd128f5bd
+SHA1: 3b884cd52d055e6bbf7e1ccf9b71c572ed66e869
+SHA256: fe40118ca887732cdbedfec7a53264c2ebe4b161fb79e2d10b777a3f65fd81b5
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mavros/tree/c655e6343ec81687d51e7185bcba7a651e361fcd
+Description: Messages for MAVROS.
+Xb-Build-Date: Sun, 29 Nov 2026 22:09:05 +0000
+
+Package: ros-jazzy-mrs-bumper
+Version: 2:1.0.4-0noble.20261128.231825~git.24bb8fe.base.7d2ded47
+Architecture: amd64
+Maintainer: "Matouš Vrba" <vrbamato@fel.cvut.cz>
+Installed-Size: 2687
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-flann406t64 (>= 4.6.0+dfsg), libopencv-highgui406t64 (>= 4.6.0+dfsg), libopencv-imgcodecs406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), liborocos-kdl1.5 (>= 1.5.1), libpcl-common1.14 (>= 1.14.0+dfsg), libpcl-filters1.14 (>= 1.14.0+dfsg), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-cv-bridge, ros-jazzy-geometry-msgs, ros-jazzy-image-geometry, ros-jazzy-image-transport, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-pcl-conversions, ros-jazzy-pcl-msgs, ros-jazzy-pcl-ros, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-tf2-geometry-msgs, ros-jazzy-tf2-ros, ros-jazzy-tf2-sensor-msgs
+Filename: ./ros-jazzy-mrs-bumper_1.0.4-0noble.20261128.231825~git.24bb8fe.base.7d2ded47_amd64.deb
+Size: 480770
+MD5sum: 7b47aaccc92dbfc76c9caa909001dac2
+SHA1: 979c57c1075d2f4413baa0c12d85f43c3c20eea9
+SHA256: 64c2d363f6c89e75bd553d9a804e79c402ebd3f197ac1acd2fac5a57d066f597
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_bumper/tree/24bb8fef3879ae7206cbd81fd819c3f7d15b6ace
+Description: Program for publishing bumper messages for reactive collision avoidance
+Xb-Build-Date: Sat, 28 Nov 2026 23:19:30 +0000
+
+Package: ros-jazzy-mrs-cmake
+Version: 2:1.0.0-0noble.20261128.224428~git.d20d6f2.base.7d2ded47
+Architecture: amd64
+Maintainer: "pum1k" <55055380+pum1k@users.noreply.github.com>
+Installed-Size: 48
+Depends: ros-jazzy-ament-cmake
+Filename: ./ros-jazzy-mrs-cmake_1.0.0-0noble.20261128.224428~git.d20d6f2.base.7d2ded47_amd64.deb
+Size: 6816
+MD5sum: b0af1384c45d91f27e0942a8e25869b9
+SHA1: 2805ef8c54077567b3d2249eae43d50e0b2d46a7
+SHA256: 79c2c57e8ba1c375f73370cf17bc470bd7a68340c7717f7f91a72a7a6e038fe8
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_cmake/tree/d20d6f2b79452503daac03f7f75b7b2ccbd4203a
+Description: MRS CMake utilities
+Xb-Build-Date: Sat, 28 Nov 2026 22:44:32 +0000
+
+Package: ros-jazzy-mrs-errorgraph-viewer
+Version: 2:2.0.0-0noble.20261202.142139~git.7c1ddb9.base.829a1157
+Architecture: amd64
+Maintainer: "Matouš Vrba" <vrbamato@fel.cvut.cz>
+Installed-Size: 552
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-highgui406t64 (>= 4.6.0+dfsg), libopencv-imgcodecs406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), graphviz, libopencv-dev, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-mrs-errorgraph-viewer_2.0.0-0noble.20261202.142139~git.7c1ddb9.base.829a1157_amd64.deb
+Size: 128856
+MD5sum: c51e7376c822d667e7283dbe4d6167d8
+SHA1: 5d8214a48151b88b128d39c459a3342e16076c83
+SHA256: 80e5272eb420d7dba9a904269a8cf486b1c894a01d789ce081c316738ef6554e
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_errorgraph_viewer/tree/7c1ddb94367c451a96b694cbfe2824a28205d457
+Description: A utility for visualization of the MRS Errorgraph.
+Xb-Build-Date: Wed, 02 Dec 2026 14:22:08 +0000
+
+Package: ros-jazzy-mrs-gazebo-common-resources
+Version: 2:2.0.0-0noble.20261128.224440~git.615b507.base.7d2ded47
+Architecture: amd64
+Maintainer: "Vojtech Spurny" <vojtech.spurny@fel.cvut.cz>
+Installed-Size: 9517
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libprotobuf32t64 (>= 3.21.12), libstdc++6 (>= 13.1), ros-jazzy-gz-common-vendor, ros-jazzy-gz-msgs-vendor, ros-jazzy-gz-sim-vendor, ros-jazzy-gz-transport-vendor, ros-jazzy-sdformat-vendor, libeigen3-dev, ros-jazzy-geometry-msgs, ros-jazzy-rclcpp, ros-jazzy-ros-gz, ros-jazzy-std-msgs, ros-jazzy-tf2, ros-jazzy-tf2-msgs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-mrs-gazebo-common-resources_2.0.0-0noble.20261128.224440~git.615b507.base.7d2ded47_amd64.deb
+Size: 9334672
+MD5sum: 0f2a13088dd0a6dc85ff80ee21fd5659
+SHA1: 33c06ed70a36b21389abc2f749d4b0c02cb89a76
+SHA256: ae98ef44b21dd51a2f6eb4089d6ee98ef8c8aeaa5f637aa81af050e569753410
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_gazebo_common_resources/tree/615b507a990026ab4640938b9b5ef1631157154d
+Description: This package contains common gazebo files (worlds, models and plugins) for the MRS system.
+Xb-Build-Date: Sat, 28 Nov 2026 22:45:08 +0000
+
+Package: ros-jazzy-mrs-icm-imu-driver
+Version: 2:1.0.0-0noble.20261128.231357~git.2c5c0f3.base.7d2ded47
+Architecture: amd64
+Maintainer: "Daniel Hert" <hert@fly4future.com>
+Installed-Size: 284
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-mrs-lib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs
+Filename: ./ros-jazzy-mrs-icm-imu-driver_1.0.0-0noble.20261128.231357~git.2c5c0f3.base.7d2ded47_amd64.deb
+Size: 81702
+MD5sum: 71a54152bd54ba49fa8c6cb88ba20075
+SHA1: 9e719c56aaf2430424aec465146bafccbcae7717
+SHA256: 4306ffb9a8e105f55affc23e13a1791d0347999ab4231836ce41242efe7e1eb8
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_icm_imu_driver/tree/2c5c0f3b177ae9dc937f7bce9cd0190f63ed4e81
+Description: ICM-42688-P IMU driver
+Xb-Build-Date: Sat, 28 Nov 2026 23:14:18 +0000
+
+Package: ros-jazzy-mrs-landing-pad-estimation
+Version: 2:1.0.0-0noble.20261128.231359~git.e6dd9e0.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 906
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-apriltag-msgs, ros-jazzy-geometry-msgs, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-nav-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-tf2, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-mrs-landing-pad-estimation_1.0.0-0noble.20261128.231359~git.e6dd9e0.base.7d2ded47_amd64.deb
+Size: 238056
+MD5sum: 2f855823f00e9eb4cd85f0f35fdb35fd
+SHA1: bd76e673c3ea5ab8e84e0e45c55c6d7d6844e4e5
+SHA256: 9aa93cfff7f85ea80f2c8e0cb565cfa44d1576eaa55196cabe9189a3ca01b480
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_precise_landing/tree/e6dd9e0d6ac924e36eae1be809233d5db1761a4b
+Description: mrs_landing_pad_estimation
+Xb-Build-Date: Sat, 28 Nov 2026 23:14:56 +0000
+
+Package: ros-jazzy-mrs-lib
+Version: 2:2.0.0-0noble.20250311.202632~git.b7742ff.base.d6f0b5bc
+Architecture: arm64
+Maintainer: Matous Vrba <matous.vrba@fel.cvut.cz>
+Installed-Size: 2408
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libopencv-dev, ros-jazzy-geometry-msgs, ros-jazzy-launch-ros, ros-jazzy-mrs-msgs, ros-jazzy-pcl-ros, ros-jazzy-rclcpp, ros-jazzy-std-msgs, ros-jazzy-tf2-geometry-msgs, ros-jazzy-visualization-msgs
+Filename: ./ros-jazzy-mrs-lib_2.0.0-0noble.20250311.202632~git.b7742ff.base.d6f0b5bc_arm64.deb
+Size: 441370
+MD5sum: 84a3657faa022095b0d1c79fa88ca517
+SHA1: bfce95e471b1fa007f5b29ff98c1adf9fc86300a
+SHA256: d7f6b1543ae3e0dc53086f27484403a272a49fbe788756c2c0f5abd715ea3e48
+Section: misc
+Priority: optional
+Description: MRS C++ libraries
+
+Package: ros-jazzy-mrs-lib
+Version: 2:2.0.0-0noble.20261128.230144~git.930fa64.base.7d2ded47
+Architecture: amd64
+Maintainer: "Matous Vrba" <matous.vrba@fel.cvut.cz>
+Installed-Size: 2734
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 4.3), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libboost-dev, libeigen3-dev, libyaml-cpp-dev, ros-jazzy-ament-cmake-core, ros-jazzy-geometry-msgs, ros-jazzy-launch-ros, ros-jazzy-mrs-cmake, ros-jazzy-mrs-msgs, ros-jazzy-nav-msgs, ros-jazzy-rclcpp, ros-jazzy-rosidl-default-generators, ros-jazzy-rosidl-default-runtime, ros-jazzy-std-msgs, ros-jazzy-tf2-eigen, ros-jazzy-tf2-geometry-msgs, ros-jazzy-visualization-msgs
+Filename: ./ros-jazzy-mrs-lib_2.0.0-0noble.20261128.230144~git.930fa64.base.7d2ded47_amd64.deb
+Size: 670292
+MD5sum: 002dd612536a9b72713726240af71903
+SHA1: 89de12f5d159d89ec0b0bae24560e78143d3b869
+SHA256: d0d5273e09cd76c57b845e4d80fc07ae3661bccecf25ab085d9706e892e1db19
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_lib/tree/930fa6491728d5cced5c12c6f95850a3f6fd4b8a
+Description: MRS C++ libraries
+Xb-Build-Date: Sat, 28 Nov 2026 23:04:19 +0000
+
+Package: ros-jazzy-mrs-modules-msgs
+Version: 2:2.0.0-0noble.20261128.224403~git.f8e74c4.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 5974
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 11), ros-jazzy-fastcdr, ros-jazzy-builtin-interfaces, ros-jazzy-geometry-msgs, ros-jazzy-rclcpp, ros-jazzy-rosidl-default-generators, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs
+Filename: ./ros-jazzy-mrs-modules-msgs_2.0.0-0noble.20261128.224403~git.f8e74c4.base.7d2ded47_amd64.deb
+Size: 408290
+MD5sum: fe89d13eadedce4526f40bf20d0ccad2
+SHA1: 03c42f03442a5efa169645357cff92fbfd8c45b2
+SHA256: 4525439f24afa420a593e07324bee7136fbfbfd7f1b49e52115064b47da38ecf
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_modules_msgs/tree/f8e74c471213014629e48e003d2f869cc0670f49
+Description: The mrs_modules_msgs package
+Xb-Build-Date: Sat, 28 Nov 2026 22:44:41 +0000
+
+Package: ros-jazzy-mrs-mpc-solvers
+Version: 2:1.0.0-0noble.20260124.100957~on.push.build.git.6a4df1a.base.eef0bbd9
+Architecture: arm64
+Maintainer: Tomas Baca <tomas.baca@fel.cvut.cz>
+Installed-Size: 801
+Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), libeigen3-dev, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-mrs-mpc-solvers_1.0.0-0noble.20260124.100957~on.push.build.git.6a4df1a.base.eef0bbd9_arm64.deb
+Size: 333354
+MD5sum: d543a82d3f5b75c5d3132f03a05b0b87
+SHA1: 7a818f28bbc5693900ef80a7f46dff4f7538a045
+SHA256: bd6701f8b3e1392cb688f3e06e53377533366c70ef6e4889380d694193bf272b
+Section: misc
+Priority: optional
+Description: The mpc_solvers package
+
+Package: ros-jazzy-mrs-mpc-solvers
+Version: 2:1.0.0-0noble.20261128.224421~git.f173ea2.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 1234
+Depends: libc6 (>= 2.27), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), libeigen3-dev, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components
+Filename: ./ros-jazzy-mrs-mpc-solvers_1.0.0-0noble.20261128.224421~git.f173ea2.base.7d2ded47_amd64.deb
+Size: 230978
+MD5sum: c0717c4a7966d4d0c13e5aac4a61a041
+SHA1: af5b0012727373e5392c385de651a99d98fbdeaf
+SHA256: fbcb46947b2f0fff01ed90da8b9a27c479875139dbe22de490d92fecd334cdc1
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_mpc_solvers/tree/f173ea285cce7bbbfc1dbc382e31c761f44b0963
+Description: The mpc_solvers package
+Xb-Build-Date: Sat, 28 Nov 2026 22:52:33 +0000
+
+Package: ros-jazzy-mrs-msgs
+Version: 2:2.0.0-0noble.20261128.224434~git.525e548.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 28716
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 11), ros-jazzy-fastcdr, ros-jazzy-builtin-interfaces, ros-jazzy-diagnostic-msgs, ros-jazzy-geometry-msgs, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs
+Filename: ./ros-jazzy-mrs-msgs_2.0.0-0noble.20261128.224434~git.525e548.base.7d2ded47_amd64.deb
+Size: 1748700
+MD5sum: ac64fa63a801916824d602e712a4d75f
+SHA1: 2ca75f3aaa9e600663701baa8c0c9a1730188088
+SHA256: 86b6b7e274624595728214f3842bd7b1d35e38371622f90c8fda9c6708c0f346
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_msgs/tree/525e548af05749e5d067a7739a01460351865743
+Description: This package included essential custom messages used by different parts of the mrs-uav-system.
+Xb-Build-Date: Sat, 28 Nov 2026 22:50:09 +0000
+
+Package: ros-jazzy-mrs-multirotor-simulator
+Version: 2:2.0.0-0noble.20250311.162818~git.128f428.base.d6f0b5bc
+Architecture: arm64
+Maintainer: klaxalk <tomas.baca@fel.cvut.cz>
+Installed-Size: 7005
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-builtin-interfaces, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-nav-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-mrs-multirotor-simulator_2.0.0-0noble.20250311.162818~git.128f428.base.d6f0b5bc_arm64.deb
+Size: 738812
+MD5sum: 94633e249ec7d45adad428b135d31c82
+SHA1: c9adf9cc902792ee24c4c0a80dce1a66054c7dab
+SHA256: 265923f66bdd5e2b883b1d8a57ae8dd8648d680d4a2e9931775b2b649f7a2182
+Section: misc
+Priority: optional
+Description: The MRS Multirotor simulator
+
+Package: ros-jazzy-mrs-multirotor-simulator
+Version: 2:2.0.0-0noble.20261128.234020~git.842bcd9.base.7d2ded47
+Architecture: amd64
+Maintainer: "klaxalk" <tomas.baca@fel.cvut.cz>
+Installed-Size: 8825
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, ros-jazzy-backward-ros, ros-jazzy-builtin-interfaces, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-multirotor-simulator-core, ros-jazzy-mrs-uav-hw-api, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-mrs-multirotor-simulator_2.0.0-0noble.20261128.234020~git.842bcd9.base.7d2ded47_amd64.deb
+Size: 1138424
+MD5sum: bd914abf782982672628b80704e53fb4
+SHA1: 4ace6fc80965e91eac6a10f967bea1c295bbcd96
+SHA256: 16f3b872e7c4e4a37905274b85920aa5d8446661e3780221b51df7f7123ea64f
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_multirotor_simulator/tree/842bcd9df2cf647a0c31d683d6ac2dbc86d180f0
+Description: The MRS Multirotor simulator
+Xb-Build-Date: Sat, 28 Nov 2026 23:44:54 +0000
+
+Package: ros-jazzy-mrs-multirotor-simulator-core
+Version: 2:2.0.0-0noble.20261128.234012~git.842bcd9.base.7d2ded47
+Architecture: amd64
+Maintainer: "klaxalk" <tomas.baca@fel.cvut.cz>
+Installed-Size: 214
+Depends: libboost-all-dev, libeigen3-dev
+Filename: ./ros-jazzy-mrs-multirotor-simulator-core_2.0.0-0noble.20261128.234012~git.842bcd9.base.7d2ded47_amd64.deb
+Size: 34290
+MD5sum: a46463339e28ccd3b7bf8ade743ee0eb
+SHA1: 458da9ff6d77969f41fdef39c1f7768c75846c0f
+SHA256: 54f36bceaf93e0a7adb584035ae8fe8d3de0c56ed6e144b7de759ba8184afc2d
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_multirotor_simulator/tree/842bcd9df2cf647a0c31d683d6ac2dbc86d180f0
+Description: The MRS Multirotor simulator core
+Xb-Build-Date: Sat, 28 Nov 2026 23:40:17 +0000
+
+Package: ros-jazzy-mrs-multirotor-simulator-plugins
+Version: 2:2.0.0-0noble.20261128.234500~git.842bcd9.base.7d2ded47
+Architecture: amd64
+Maintainer: "klaxalk" <tomas.baca@fel.cvut.cz>
+Installed-Size: 327
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, ros-jazzy-mrs-lib, ros-jazzy-mrs-multirotor-simulator, ros-jazzy-mrs-multirotor-simulator-core, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components
+Filename: ./ros-jazzy-mrs-multirotor-simulator-plugins_2.0.0-0noble.20261128.234500~git.842bcd9.base.7d2ded47_amd64.deb
+Size: 75460
+MD5sum: 9a51a7d4e57a02f631ebeec5bca53231
+SHA1: c831a137fb5fe8d3564b347cc389dbd145e54588
+SHA256: 533793ee4a5614971e0451fe61e462efc88305ca09e7cadbebad3a35aabb3301
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_multirotor_simulator/tree/842bcd9df2cf647a0c31d683d6ac2dbc86d180f0
+Description: Example world and UAV plugins for the MRS Multirotor simulator
+Xb-Build-Date: Sat, 28 Nov 2026 23:45:35 +0000
+
+Package: ros-jazzy-mrs-octomap-mapping-planning
+Version: 2:2.0.0-0noble.20261128.234003~git.4f75e6a.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 139
+Depends: ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-octomap-planner, ros-jazzy-mrs-octomap-server, ros-jazzy-octomap-rviz-plugins
+Filename: ./ros-jazzy-mrs-octomap-mapping-planning_2.0.0-0noble.20261128.234003~git.4f75e6a.base.7d2ded47_amd64.deb
+Size: 15548
+MD5sum: 581bdf448b7635fea3d8dd8a11f49997
+SHA1: ab8130e241107bf61e2e33c50b024a123c2bcdb5
+SHA256: d9c324305cb9265af47146c9c143ed41e06847455fd1bed0a35e879b5e0694b9
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_octomap_mapping_planning/tree/4f75e6a94fec69bf236f68528921fe38dada3d5f
+Description: MRS Octomap Mapping Planning
+Xb-Build-Date: Sat, 28 Nov 2026 23:40:08 +0000
+
+Package: ros-jazzy-mrs-octomap-planner
+Version: 2:1.0.0-0noble.20261128.232838~git.eccf363.base.7d2ded47
+Architecture: amd64
+Maintainer: "Petr Stibinger" <stibipet@fel.cvut.cz>
+Installed-Size: 2881
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libgomp1 (>= 6), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-dynamic-edt-3d, ros-jazzy-octomap, ros-jazzy-geometry-msgs, ros-jazzy-mrs-lib, ros-jazzy-mrs-modules-msgs, ros-jazzy-mrs-msgs, ros-jazzy-mrs-subt-planning-lib, ros-jazzy-nav-msgs, ros-jazzy-octomap-msgs, ros-jazzy-octomap-ros, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-mrs-octomap-planner_1.0.0-0noble.20261128.232838~git.eccf363.base.7d2ded47_amd64.deb
+Size: 559382
+MD5sum: c7a6ba82d5d1f2b47247bc0cd91434da
+SHA1: 203b6e0eb4cc06f24931303b5bba06204f185a0f
+SHA256: 71a2909609b65938064d7257e67043e6ba6c9799bfb88366718720ac903c936c
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_octomap_planner/tree/eccf363058f18b2766a5a1bb96ac61cea304b492
+Description: The Octomap Planner package
+Xb-Build-Date: Sat, 28 Nov 2026 23:30:17 +0000
+
+Package: ros-jazzy-mrs-octomap-server
+Version: 2:2.0.0-0noble.20261128.231354~git.b5385bf.base.7d2ded47
+Architecture: amd64
+Maintainer: "Petr Stibinger" <petr.stibinger@fel.cvut.cz>
+Installed-Size: 2235
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libgomp1 (>= 6), liborocos-kdl1.5 (>= 1.5.1), libpcl-common1.14 (>= 1.14.0+dfsg), libpcl-filters1.14 (>= 1.14.0+dfsg), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-octomap, ros-jazzy-geometry-msgs, ros-jazzy-laser-geometry, ros-jazzy-mrs-lib, ros-jazzy-mrs-modules-msgs, ros-jazzy-mrs-msgs, ros-jazzy-octomap-msgs, ros-jazzy-pcl-conversions, ros-jazzy-pcl-ros, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs
+Filename: ./ros-jazzy-mrs-octomap-server_2.0.0-0noble.20261128.231354~git.b5385bf.base.7d2ded47_amd64.deb
+Size: 381224
+MD5sum: 71477739a3ee39f5e79184a5bf004c63
+SHA1: 223a73e06a9039620bb858c9919c388941fa7227
+SHA256: f7155b75593c5af059f6764bd0f04ce4d572b9c36170c3651058a63361acb905
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_octomap_server/tree/b5385bfa238f478a092c0562d5d27473e6ebf039
+Description: MRS Octomap server
+Xb-Build-Date: Sat, 28 Nov 2026 23:15:47 +0000
+
+Package: ros-jazzy-mrs-odometry-republisher
+Version: 2:2.0.0-0noble.20261128.231535~git.7faed85.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 698
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-tf2, ros-jazzy-tf2-eigen, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-mrs-odometry-republisher_2.0.0-0noble.20261128.231535~git.7faed85.base.7d2ded47_amd64.deb
+Size: 173942
+MD5sum: 40dfa58bdd8499f0ed81250d719379d5
+SHA1: 28a03107b5dc1738a9489a3927e23c8739206a3c
+SHA256: 67b8f4e4803677079924adeb1d95938e00c04e33d32230493aaefdd0d28b1885
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_utils/tree/7faed85a0df2f1d50a5419a9c60c93a8972d7348
+Description: mrs_odometry_republisher
+Xb-Build-Date: Sat, 28 Nov 2026 23:16:16 +0000
+
+Package: ros-jazzy-mrs-open-vins-core
+Version: 2:2.0.0-0noble.20261129.003655~git.17b8817.base.7d2ded47
+Architecture: amd64
+Maintainer: "ubuntu" <ubuntu@todo.todo>
+Installed-Size: 2534
+Depends: ros-jazzy-mrs-open-vins-estimator-plugin, ros-jazzy-mrs-vins-imu-filter, ros-jazzy-mrs-vins-republisher, ros-jazzy-ov-core, ros-jazzy-ov-eval, ros-jazzy-ov-init, ros-jazzy-ov-msckf
+Filename: ./ros-jazzy-mrs-open-vins-core_2.0.0-0noble.20261129.003655~git.17b8817.base.7d2ded47_amd64.deb
+Size: 36472
+MD5sum: 55d9ac4fac2f9936dc880c498bcc822f
+SHA1: ef835db148e239c85880a3b6349f6027eb17dbd0
+SHA256: b4053d5fe8df583bb1c17728f4bc5f5bb7b256bfc276bf0ee8a6fcc369e6bf1e
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_open_vins_core/tree/17b881751c2e88e418300684b48fb0da8eff3569
+Description: TODO: Package description
+Xb-Build-Date: Sun, 29 Nov 2026 00:37:02 +0000
+
+Package: ros-jazzy-mrs-open-vins-estimator-plugin
+Version: 2:2.0.0-0noble.20261129.001607~git.720206c.base.7d2ded47
+Architecture: amd64
+Maintainer: "Matej Petrlik" <petrlmat@fel.cvut.cz>
+Installed-Size: 183
+Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-mrs-lib, ros-jazzy-mrs-uav-managers, ros-jazzy-mrs-uav-state-estimators, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components
+Filename: ./ros-jazzy-mrs-open-vins-estimator-plugin_2.0.0-0noble.20261129.001607~git.720206c.base.7d2ded47_amd64.deb
+Size: 27712
+MD5sum: a95ff86c3e87143abf709baf2c31cd50
+SHA1: ebf2876917fdc4bda2c01b740269b5035e9d345b
+SHA256: 50dd44563d05e40bb8725f7379d7676c8e6447409e1ea33d021effab74da219f
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_open_vins_estimator_plugin/tree/720206cf3eded91ffc47ee7708e287461a4d96ea
+Description: MRS open_vins state estimator plugin
+Xb-Build-Date: Sun, 29 Nov 2026 00:16:36 +0000
+
+Package: ros-jazzy-mrs-pcl-tools
+Version: 2:2.0.0-0noble.20261128.231331~git.bbd3328.base.7d2ded47
+Architecture: amd64
+Maintainer: "Pavel Petracek" <petrapa6@fel.cvut.cz>
+Installed-Size: 2423
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 4.3), libpcl-common1.14 (>= 1.14.0+dfsg), libpcl-features1.14 (>= 1.14.0+dfsg), libpcl-filters1.14 (>= 1.14.0+dfsg), libpcl-io1.14 (>= 1.14.0+dfsg), libpcl-search1.14 (>= 1.14.0+dfsg), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-fastcdr, libeigen3-dev, ros-jazzy-geometry-msgs, ros-jazzy-image-transport, ros-jazzy-mrs-lib, ros-jazzy-mrs-modules-msgs, ros-jazzy-mrs-msgs, ros-jazzy-ouster-ros, ros-jazzy-pcl-conversions, ros-jazzy-pcl-ros, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-tf2-eigen, ros-jazzy-visualization-msgs
+Filename: ./ros-jazzy-mrs-pcl-tools_2.0.0-0noble.20261128.231331~git.bbd3328.base.7d2ded47_amd64.deb
+Size: 400154
+MD5sum: b21309072cb0f4508cc34274588e9860
+SHA1: 901892bac4eb46b49ef1552b49733a9c3bb1aff6
+SHA256: bf43578bdfb5bc37422bccfaf6ab425741b961e8e4af2feb22f744f3eeb3cd07
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_pcl_tools/tree/bbd332875d67feeae1d77ebc413c3f2776828de1
+Description: Pointcloud tools package
+Xb-Build-Date: Sat, 28 Nov 2026 23:15:27 +0000
+
+Package: ros-jazzy-mrs-point-lio-core
+Version: 2:2.0.0-0noble.20261129.002850~git.e822806.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 192
+Depends: ros-jazzy-mrs-point-lio-estimator-plugin, ros-jazzy-point-lio
+Filename: ./ros-jazzy-mrs-point-lio-core_2.0.0-0noble.20261129.002850~git.e822806.base.7d2ded47_amd64.deb
+Size: 21262
+MD5sum: 8afe49770a49c16a2ccac1e36bae9cb3
+SHA1: 69700b1a138775c62f70a52e1a51b20bed3d25f2
+SHA256: 5fe6a9d15c9fec8b07f42be0881a0e6a74095318a37735071c83e0442d3db5ab
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_point_lio_core/tree/e8228062ce1cd705b2c9fc60b8f07a25501efd0f
+Description: MRS PointLIO core
+Xb-Build-Date: Sun, 29 Nov 2026 00:28:57 +0000
+
+Package: ros-jazzy-mrs-point-lio-estimator-plugin
+Version: 2:2.0.0-0noble.20261129.001607~git.b43af57.base.7d2ded47
+Architecture: amd64
+Maintainer: "Matej Petrlik" <petrlmat@fel.cvut.cz>
+Installed-Size: 176
+Depends: libc6 (>= 2.32), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-mrs-lib, ros-jazzy-mrs-uav-managers, ros-jazzy-mrs-uav-state-estimators, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components
+Filename: ./ros-jazzy-mrs-point-lio-estimator-plugin_2.0.0-0noble.20261129.001607~git.b43af57.base.7d2ded47_amd64.deb
+Size: 27044
+MD5sum: 3ce24cc71eec6f4cede8e04a5a65bae2
+SHA1: 0c069245f07933a72f9bcc1bb4c462c5d98425d8
+SHA256: 2bea20844afd7f81f1d978dd01b5c0dcdedfd63e259a9e3df65aff8340921c92
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_point_lio_estimator_plugin/tree/b43af57300b43a29ab6bfa1c68a9442fb869cea1
+Description: MRS Point LIO state estimator plugin
+Xb-Build-Date: Sun, 29 Nov 2026 00:16:36 +0000
+
+Package: ros-jazzy-mrs-precise-landing
+Version: 2:1.0.0-0noble.20261128.231508~git.e6dd9e0.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 1981
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-geometry-msgs, ros-jazzy-mrs-landing-pad-estimation, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components
+Filename: ./ros-jazzy-mrs-precise-landing_1.0.0-0noble.20261128.231508~git.e6dd9e0.base.7d2ded47_amd64.deb
+Size: 334284
+MD5sum: 8aada1dbca5b5a7cf72187f0aae16650
+SHA1: 2eee1c9dea0bce72aae4ebca16db5c1e2c3ca6c5
+SHA256: ba16f4aa33708efdf19f80e9c5a04de4c27f0cb263bd4d673652ed234a00a947
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_precise_landing/tree/e6dd9e0d6ac924e36eae1be809233d5db1761a4b
+Description: mrs_precise_landing
+Xb-Build-Date: Sat, 28 Nov 2026 23:16:30 +0000
+
+Package: ros-jazzy-mrs-precise-landing-gazebo
+Version: 2:1.0.0-0noble.20261128.231500~git.e6dd9e0.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 97
+Depends: ros-jazzy-mrs-gazebo-common-resources, ros-jazzy-ros-gz
+Filename: ./ros-jazzy-mrs-precise-landing-gazebo_1.0.0-0noble.20261128.231500~git.e6dd9e0.base.7d2ded47_amd64.deb
+Size: 20126
+MD5sum: 49fae29da217db5565c7107662bf99fc
+SHA1: a95aa1303e3af1090c13e6d472f59a459cf688a4
+SHA256: c51c92b79e301670367abf8d95cc68db95f2a149a6595ac5697fe65772d7f40b
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_precise_landing/tree/e6dd9e0d6ac924e36eae1be809233d5db1761a4b
+Description: mrs_precise_landing_gazebo
+Xb-Build-Date: Sat, 28 Nov 2026 23:15:05 +0000
+
+Package: ros-jazzy-mrs-realsense
+Version: 2:2.0.0-0noble.20261128.221822~git.b767534.base.ee22276b
+Architecture: arm64
+Maintainer: "Jakub Lenner" <jakub.lenner@fel.cvut.cz>
+Installed-Size: 100
+Depends: ros-jazzy-builtin-interfaces, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-rclcpp, ros-jazzy-realsense2-camera
+Filename: ./ros-jazzy-mrs-realsense_2.0.0-0noble.20261128.221822~git.b767534.base.ee22276b_arm64.deb
+Size: 14308
+MD5sum: 3223ebe1b2f2bcbaca066a719aaae56c
+SHA1: 1044e8e88dd3632aa852b150234979f0902a2d8f
+SHA256: bbae9394e916cc19bf03972ae6c7dc1d4d054d1f6c5fec0bb5648d1d25adc26e
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/realsense/tree/b7675348e18f20f4043b2457e8fc3631d0893d54
+Description: MRS Realsense
+Xb-Build-Date: Sat, 28 Nov 2026 22:18:26 +0000
+
+Package: ros-jazzy-mrs-realsense
+Version: 2:2.0.0-0noble.20261129.220326~git.b767534.base.7d2ded47
+Architecture: amd64
+Maintainer: "Jakub Lenner" <jakub.lenner@fel.cvut.cz>
+Installed-Size: 100
+Depends: ros-jazzy-builtin-interfaces, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-rclcpp, ros-jazzy-realsense2-camera
+Filename: ./ros-jazzy-mrs-realsense_2.0.0-0noble.20261129.220326~git.b767534.base.7d2ded47_amd64.deb
+Size: 14322
+MD5sum: ec3b46a9fd95e5d6ea3283cf209c607e
+SHA1: 59887f564c5c25d67d8bfa1783a27ea78e00cc5c
+SHA256: 480f66861cd160e0f635459e79c48f25ef4e90550646b99ac84eea1b847bd887
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/realsense/tree/b7675348e18f20f4043b2457e8fc3631d0893d54
+Description: MRS Realsense
+Xb-Build-Date: Sun, 29 Nov 2026 22:03:28 +0000
+
+Package: ros-jazzy-mrs-robofly-core
+Version: 2:2.0.0-0noble.20261128.224429~git.848590e.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 250
+Filename: ./ros-jazzy-mrs-robofly-core_2.0.0-0noble.20261128.224429~git.848590e.base.7d2ded47_amd64.deb
+Size: 51820
+MD5sum: 4c8d5ed6e75a71b0149a4f1500d1af7c
+SHA1: defdb0f2e6360a49eab26e419f0c041450461316
+SHA256: 385b5d246e9435fdec45ddea51252ddc4bc0e9ec2e5ab275c091b977a1ab67d9
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_robofly_core/tree/848590e4814c4a0ca182d9944fe236cbe2d800bb
+Description: Core resources for the Fly4Future's Robofly drone
+Xb-Build-Date: Sat, 28 Nov 2026 22:44:35 +0000
+
+Package: ros-jazzy-mrs-rviz-plugins
+Version: 2:2.0.0-0noble.20261128.230230~git.06c70d9.base.7d2ded47
+Architecture: amd64
+Maintainer: "Afzal Ahmad" <afzal.ahmad@fel.cvut.cz>
+Installed-Size: 1441
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libopencv-core406t64 (>= 4.6.0+dfsg), libqt5core5t64 (>= 5.15.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-rviz-ogre-vendor, libpcl-dev, qt6-base-dev, ros-jazzy-cv-bridge, ros-jazzy-eigen3-cmake-module, ros-jazzy-image-transport, ros-jazzy-message-filters, ros-jazzy-mrs-msgs, ros-jazzy-pcl-conversions, ros-jazzy-pcl-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rviz-common, ros-jazzy-sensor-msgs, ros-jazzy-sophus, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-mrs-rviz-plugins_2.0.0-0noble.20261128.230230~git.06c70d9.base.7d2ded47_amd64.deb
+Size: 318490
+MD5sum: 1cbaf52eefafef114f882f9011bd248b
+SHA1: 09a9881b8be52f7731b1b747614df58cab5e543d
+SHA256: 4e1eca5849a59c6ef8383ccd16c498f2c2d2290a8a92914327cff4db5a012d32
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_rviz_plugins/tree/06c70d9d01f32de4bee4476e979dc3fcd40903cd
+Description: Plugin for rviz to work with the MRS system
+Xb-Build-Date: Sat, 28 Nov 2026 23:03:46 +0000
+
+Package: ros-jazzy-mrs-sensor-info
+Version: 2:1.0.0-0noble.20261128.231649~git.7faed85.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 289
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-mrs-lib, ros-jazzy-mrs-modules-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components
+Filename: ./ros-jazzy-mrs-sensor-info_1.0.0-0noble.20261128.231649~git.7faed85.base.7d2ded47_amd64.deb
+Size: 83874
+MD5sum: 8f736048909751899b6e9961fa576e6c
+SHA1: 65ccb715f8d48d5b3e4c39a770cf3f83522c498f
+SHA256: 63d4fc226cfc13c0ca14bcc5a99f855c2a8b5944c7b6c88094c3d69b7072a223
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_utils/tree/7faed85a0df2f1d50a5419a9c60c93a8972d7348
+Description: The MRS Sensor Info package
+Xb-Build-Date: Sat, 28 Nov 2026 23:17:13 +0000
+
+Package: ros-jazzy-mrs-serial
+Version: 2:2.0.0-0noble.20261128.231352~git.188d6cd.base.7d2ded47
+Architecture: amd64
+Maintainer: "ubuntu" <ubuntu@todo.todo>
+Installed-Size: 981
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-mrs-lib, ros-jazzy-mrs-modules-msgs, ros-jazzy-mrs-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-std-srvs
+Filename: ./ros-jazzy-mrs-serial_2.0.0-0noble.20261128.231352~git.188d6cd.base.7d2ded47_amd64.deb
+Size: 222358
+MD5sum: 847dc3bcf6f00c36f05ce28ff084cbc9
+SHA1: 9520e75d704f3f5fd9338f9e4ecfbce2e2c80a6a
+SHA256: be109e103860ae07810e08183aab0e9f1f5dacc2ebd0d2eb200db97a12329d97
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_serial/tree/188d6cd450f1da238e0357e7a91d637a2c1074d6
+Description: TODO: Package description
+Xb-Build-Date: Sat, 28 Nov 2026 23:14:28 +0000
+
+Package: ros-jazzy-mrs-subt-planning-lib
+Version: 2:0.0.4-0noble.20261128.231712~git.a84157e.base.7d2ded47
+Architecture: amd64
+Maintainer: "Vit Kratky" <kratkvit@fel.cvut.cz>
+Installed-Size: 363
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libpcl-common1.14 (>= 1.14.0+dfsg), libpcl-io1.14 (>= 1.14.0+dfsg), libpcl-kdtree1.14 (>= 1.14.0+dfsg), libpcl-octree1.14 (>= 1.14.0+dfsg), libstdc++6 (>= 13.1), libpcl-dev, ros-jazzy-mrs-lib, ros-jazzy-octomap-msgs, ros-jazzy-octomap-ros, ros-jazzy-pcl-conversions, ros-jazzy-pcl-ros, ros-jazzy-rclcpp, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-tf2, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-mrs-subt-planning-lib_0.0.4-0noble.20261128.231712~git.a84157e.base.7d2ded47_amd64.deb
+Size: 109256
+MD5sum: 03498a01353c34b1f0272aed4236f905
+SHA1: 0227e65ab4a09f8a95043bc0be639139fc811d29
+SHA256: 643154a752825c4e505fef96df4c495e25367bed7c06876dfa37037ee30cabc4
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_subt_planning_lib/tree/a84157e00ec71bd616e5d9da3e82efaa76a329e0
+Description: Package for planning in darpa SubT challenge
+Xb-Build-Date: Sat, 28 Nov 2026 23:17:49 +0000
+
+Package: ros-jazzy-mrs-tf-connector
+Version: 2:1.0.0-0noble.20261128.231445~git.7faed85.base.7d2ded47
+Architecture: amd64
+Maintainer: "Matouš Vrba" <matous.vrba@fel.cvut.cz>
+Installed-Size: 823
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-mrs-lib, ros-jazzy-mrs-modules-msgs, ros-jazzy-mrs-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-tf2, ros-jazzy-tf2-ros, ros-jazzy-tf2-sensor-msgs, ros-jazzy-visualization-msgs
+Filename: ./ros-jazzy-mrs-tf-connector_1.0.0-0noble.20261128.231445~git.7faed85.base.7d2ded47_amd64.deb
+Size: 212498
+MD5sum: 4f02ed8ccbc9e04aec0cad7505857de0
+SHA1: daef325618f5cbe1509d20d7d4ac98ffd59e83fe
+SHA256: a96ca3f1ac46b839a0c001cf32baac293ad2f82b79dc8bdc4cb03ee49109438c
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_utils/tree/7faed85a0df2f1d50a5419a9c60c93a8972d7348
+Description: A package for connecting two transform trees via root frames
+Xb-Build-Date: Sat, 28 Nov 2026 23:15:32 +0000
+
+Package: ros-jazzy-mrs-tf-mirror
+Version: 2:1.0.0-0noble.20261128.231401~git.7faed85.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 749
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-mrs-lib, ros-jazzy-mrs-modules-msgs, ros-jazzy-mrs-msgs, ros-jazzy-nav-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-tf2, ros-jazzy-tf2-ros, ros-jazzy-tf2-sensor-msgs
+Filename: ./ros-jazzy-mrs-tf-mirror_1.0.0-0noble.20261128.231401~git.7faed85.base.7d2ded47_amd64.deb
+Size: 185520
+MD5sum: 40a69b0a8accb4cd4ac2eda02e71466d
+SHA1: 615e233bad69e8e3a8b90009f5c92b4fc2e4c4ac
+SHA256: 5bce9271c896eac61bcd5266bf19c723c296e30491a509764a989244c05cb6e9
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_utils/tree/7faed85a0df2f1d50a5419a9c60c93a8972d7348
+Description: The TF Mirror package
+Xb-Build-Date: Sat, 28 Nov 2026 23:14:41 +0000
+
+Package: ros-jazzy-mrs-tf-reconfigure
+Version: 2:1.0.0-0noble.20261128.231620~git.7faed85.base.7d2ded47
+Architecture: amd64
+Maintainer: "Daniel Hert" <daniel.hert@fel.cvut.cz>
+Installed-Size: 300
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-mrs-lib, ros-jazzy-mrs-modules-msgs, ros-jazzy-mrs-msgs, ros-jazzy-nav-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-tf2, ros-jazzy-tf2-ros, ros-jazzy-tf2-sensor-msgs
+Filename: ./ros-jazzy-mrs-tf-reconfigure_1.0.0-0noble.20261128.231620~git.7faed85.base.7d2ded47_amd64.deb
+Size: 83844
+MD5sum: 87f1bcf90abd4aff026f2364e963518f
+SHA1: c8ca79f6f36a410f53e29733df4979b1131e443a
+SHA256: 301e372f6d3b1c880ce19b0e3a62e03f496f6db31c1d8215ec819c757af1e5b2
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_utils/tree/7faed85a0df2f1d50a5419a9c60c93a8972d7348
+Description: The mrs_tf_reconfigure package
+Xb-Build-Date: Sat, 28 Nov 2026 23:16:45 +0000
+
+Package: ros-jazzy-mrs-uav-ardupilot-api
+Version: 2:2.0.0-0noble.20261128.234028~git.1634de4.base.7d2ded47
+Architecture: amd64
+Maintainer: "Frantisek Nekovar" <nekovfra@fel.cvut.cz>
+Installed-Size: 3227
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), mrs-geographiclib-datasets, ros-jazzy-builtin-interfaces, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mavros, ros-jazzy-mavros-extras, ros-jazzy-mavros-msgs, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-hw-api, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-mrs-uav-ardupilot-api_2.0.0-0noble.20261128.234028~git.1634de4.base.7d2ded47_amd64.deb
+Size: 450444
+MD5sum: 288ef6db7edef1597021b5342a985a16
+SHA1: 48f632b2f83ac1d392f69cc076bbf4e72d0feafd
+SHA256: 0584b4a02acac88daf0fedeff66d14c9348f44ab17781b8741f5a0930a04effc
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_ardupilot_api/tree/1634de45ced67b59c52759315c30a1af30f8b115
+Description: ArduPilot API for MRS UAV System
+Xb-Build-Date: Sat, 28 Nov 2026 23:42:26 +0000
+
+Package: ros-jazzy-mrs-uav-autostart
+Version: 2:2.0.0-0noble.20261128.232834~git.4ed0f0a.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 2932
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-backward-ros, ros-jazzy-builtin-interfaces, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-testing, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-std-msgs, ros-jazzy-std-srvs
+Filename: ./ros-jazzy-mrs-uav-autostart_2.0.0-0noble.20261128.232834~git.4ed0f0a.base.7d2ded47_amd64.deb
+Size: 414568
+MD5sum: 9b67e9b77107b45f917c85903d218e77
+SHA1: 7ef019def4074416bff96bd2494bc31538f01206
+SHA256: 8eb3dc54b9480fcbf176d932661b8e3cef424f07a147c3a27c090f5818ad21f6
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_autostart/tree/4ed0f0a0e48fa0b40fe6af380b54f6a834dae011
+Description: MRS UAV Autostart
+Xb-Build-Date: Sat, 28 Nov 2026 23:30:19 +0000
+
+Package: ros-jazzy-mrs-uav-bluetooth
+Version: 2:0.3.0-0noble.20261201.073107~git.183d31d.base.8a89bb32
+Architecture: amd64
+Maintainer: "Vojtech Vrba" <vojtech.vrba@fel.cvut.cz>
+Installed-Size: 18184
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), mrs-libsdbus-c++ (>= 2.4.0), ros-jazzy-fastcdr, libyaml-cpp-dev, openssh-client, openssh-server, ros-jazzy-ament-index-cpp, ros-jazzy-ament-index-python, ros-jazzy-builtin-interfaces, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-nav-msgs, ros-jazzy-rcl-interfaces, ros-jazzy-rclcpp, ros-jazzy-rcpputils, ros-jazzy-rosidl-default-runtime, ros-jazzy-rosidl-runtime-cpp, ros-jazzy-rosidl-typesupport-introspection-cpp, ros-jazzy-std-msgs, ros-jazzy-std-srvs
+Filename: ./ros-jazzy-mrs-uav-bluetooth_0.3.0-0noble.20261201.073107~git.183d31d.base.8a89bb32_amd64.deb
+Size: 2259912
+MD5sum: 374aa589b995ebe69a0da80df02c64fd
+SHA1: 48ae67699d11c543b877275f6d493136cacff752
+SHA256: c2a7fe7975530f991abc7ca368638c5b3ccc7c31e2aab59b729579b5996640d8
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_bluetooth/tree/183d31d7ee73ca39b609cbb09cda864c77cab13c
+Description: ROS 2 Bluetooth support for MRS UAV System.
+Xb-Build-Date: Tue, 01 Dec 2026 07:37:22 +0000
+
+Package: ros-jazzy-mrs-uav-controllers
+Version: 2:2.0.0-0noble.20261129.000017~git.a9d152a.base.7d2ded47
+Architecture: amd64
+Maintainer: "klaxalk" <tomas.baca@fel.cvut.cz>
+Installed-Size: 2611
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, ros-jazzy-builtin-interfaces, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-mpc-solvers, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-managers, ros-jazzy-mrs-uav-testing, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-sensor-msgs
+Filename: ./ros-jazzy-mrs-uav-controllers_2.0.0-0noble.20261129.000017~git.a9d152a.base.7d2ded47_amd64.deb
+Size: 524718
+MD5sum: 737699e6fb640c69146ef064ea3ff555
+SHA1: 77ffdaef1367bc60d18c7f41baa942ae47a87853
+SHA256: bb01836e2992686220f67f1af80975b45ff3b7e96c32e02f7fa7e2d771dae5fd
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_controllers/tree/a9d152a937599615023f821940def0241322cdfe
+Description: MRS UAV Controllers
+Xb-Build-Date: Sun, 29 Nov 2026 00:02:05 +0000
+
+Package: ros-jazzy-mrs-uav-core
+Version: 2:2.0.0-0noble.20261129.001654~git.abe1633.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 61
+Depends: moreutils, mrs-uav-shell-additions, ros-jazzy-builtin-interfaces, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-multirotor-simulator, ros-jazzy-mrs-uav-autostart, ros-jazzy-mrs-uav-controllers, ros-jazzy-mrs-uav-diagnostics-sensors, ros-jazzy-mrs-uav-hw-api, ros-jazzy-mrs-uav-managers, ros-jazzy-mrs-uav-state-estimators, ros-jazzy-mrs-uav-status, ros-jazzy-mrs-uav-testing, ros-jazzy-mrs-uav-trackers, ros-jazzy-mrs-uav-trajectory-generation, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rmw-cyclonedds-cpp, ros-jazzy-rmw-zenoh-cpp, tmux, tmuxinator
+Filename: ./ros-jazzy-mrs-uav-core_2.0.0-0noble.20261129.001654~git.abe1633.base.7d2ded47_amd64.deb
+Size: 7944
+MD5sum: 6f482ec22e2790adfd560bf79c255529
+SHA1: 4a1d031134cd16ef81611dcd4f5b10e0270a20b7
+SHA256: 037766d94780c7e1628cbf0ee041d67339296a2d16ecfdb2ffa23e775b68d1c0
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_core/tree/abe163339228b95cad9c5da532ca28584ae465a8
+Description: MRS UAV Core
+Xb-Build-Date: Sun, 29 Nov 2026 00:16:58 +0000
+
+Package: ros-jazzy-mrs-uav-deployment
+Version: 2:2.0.0-0noble.20261128.224432~git.8562700.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 1076
+Depends: ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-mrs-uav-deployment_2.0.0-0noble.20261128.224432~git.8562700.base.7d2ded47_amd64.deb
+Size: 495596
+MD5sum: a03e46eb8f268841874eb5037c8bd3ad
+SHA1: 3fb396521104c9fa0440119551e0d5f6babddf4d
+SHA256: 611022e3194f16fa08e2676551bd42883c71c83bf9cf53ae2adaff877cf7feea
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_deployment/tree/8562700f7500fafab483f23788f77383ece159d4
+Description: MRS UAV Deployment
+Xb-Build-Date: Sat, 28 Nov 2026 22:44:42 +0000
+
+Package: ros-jazzy-mrs-uav-diagnostics-sensors
+Version: 2:2.0.0-0noble.20261128.235938~git.18e5966.base.7d2ded47
+Architecture: amd64
+Maintainer: "Vojtech Spurny" <spurny@fly4future.com>
+Installed-Size: 1992
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), nlohmann-json3-dev, ros-jazzy-ament-index-cpp, ros-jazzy-diagnostic-msgs, ros-jazzy-geometry-msgs, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-managers, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-mrs-uav-diagnostics-sensors_2.0.0-0noble.20261128.235938~git.18e5966.base.7d2ded47_amd64.deb
+Size: 312766
+MD5sum: c28499995418926542744ea35ebabb62
+SHA1: 2365609ef31712f1c8cd90698e7145ef195f0bfb
+SHA256: ab8dd2c1c28bd86567b51c9193bb892e623b340b4df13bb78ba239a18de56389
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_diagnostics_sensors/tree/18e5966def35e20b6b3cd323cb9f6dd395d0b000
+Description: Concrete DiagnosticsSensorHandler plugin implementations (GNSS, camera, generic, magnetometer, remote controller) for mrs_uav_managers's DiagnosticsManager.
+Xb-Build-Date: Sun, 29 Nov 2026 00:00:19 +0000
+
+Package: ros-jazzy-mrs-uav-dji-tello-api
+Version: 2:2.0.0-0noble.20261128.234029~git.eb3a804.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 2185
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, python3-av, ros-jazzy-backward-ros, ros-jazzy-builtin-interfaces, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mavros-msgs, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-hw-api, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclpy, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-tf-transformations
+Filename: ./ros-jazzy-mrs-uav-dji-tello-api_2.0.0-0noble.20261128.234029~git.eb3a804.base.7d2ded47_amd64.deb
+Size: 330718
+MD5sum: c9db97c69f2ca18762da22c36bf9f884
+SHA1: 0c48e37edd3dad7adb21ec9fe2951882f9e21d19
+SHA256: f1da3fa82c465073b593d4a2bb7e5007e2f9056f088e827af04136580de17271
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_dji_tello_api/tree/eb3a8045125ea7eb3f240a86a877ed9359d15327
+Description: DJI TELLO API for MRS UAV System
+Xb-Build-Date: Sat, 28 Nov 2026 23:41:44 +0000
+
+Package: ros-jazzy-mrs-uav-flightforge-simulator
+Version: 2:2.0.0-0noble.20261129.000016~git.e4715a8.base.7d2ded47
+Architecture: amd64
+Maintainer: "David Capek" <capekda4@fel.cvut.cz>
+Installed-Size: 5990
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-imgcodecs406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-fastcdr, libeigen3-dev, libomp-dev, ros-jazzy-backward-ros, ros-jazzy-builtin-interfaces, ros-jazzy-geometry-msgs, ros-jazzy-image-transport, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-multirotor-simulator, ros-jazzy-mrs-uav-hw-api, ros-jazzy-nav-msgs, ros-jazzy-pcl-conversions, ros-jazzy-pcl-ros, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-rosgraph-msgs, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-stereo-image-proc
+Filename: ./ros-jazzy-mrs-uav-flightforge-simulator_2.0.0-0noble.20261129.000016~git.e4715a8.base.7d2ded47_amd64.deb
+Size: 840438
+MD5sum: ac4786df7f4d6924c5433bc28d145b31
+SHA1: 250746273200ad2ea57df0f5d47c7461d4c83b67
+SHA256: 485bc50cf87c4dd07e9db32d1a96b36bfba6e9a787c018212716234d8768f69f
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_unreal_simulation/tree/e4715a8c75aac70a9bcd7f75113746b938139117
+Description: The MRS FlightForge simulator
+Xb-Build-Date: Sun, 29 Nov 2026 00:02:59 +0000
+
+Package: ros-jazzy-mrs-uav-gazebo-simulator
+Version: 2:2.0.0-0noble.20261129.000021~git.fad73d1.base.7d2ded47
+Architecture: amd64
+Maintainer: "Vojtech Spurny" <vojtech.spurny@fel.cvut.cz>
+Installed-Size: 55377
+Depends: python3-jinja2, ros-jazzy-mavros, ros-jazzy-mrs-gazebo-common-resources, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-px4-api, ros-jazzy-px4, ros-jazzy-rclpy, ros-jazzy-ros-gz, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-mrs-uav-gazebo-simulator_2.0.0-0noble.20261129.000021~git.fad73d1.base.7d2ded47_amd64.deb
+Size: 10738654
+MD5sum: 21cf32dc037880ec935ed7a93d2cb255
+SHA1: fd69fb8cb19dbbca872fee60426c7f0f2b2aa2c5
+SHA256: 076b74a68fabf001afbfaa3c4dba239fd2a2cf4c9cd55b18a620baf4a540812d
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_gazebo_simulator/tree/fad73d1c7962599681c74164d6c5a89bf5f107fd
+Description: The MRS UAV Gazebo simulator package.
+Xb-Build-Date: Sun, 29 Nov 2026 00:00:41 +0000
+
+Package: ros-jazzy-mrs-uav-hw-api
+Version: 2:2.0.0-0noble.20261128.232814~git.874fd0a.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 4245
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, ros-jazzy-backward-ros, ros-jazzy-builtin-interfaces, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-testing, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-mrs-uav-hw-api_2.0.0-0noble.20261128.232814~git.874fd0a.base.7d2ded47_amd64.deb
+Size: 602158
+MD5sum: d34fc8b008c80af50208a5f198dd812d
+SHA1: cb5da9766e80a973c4d372690df856b6c5efb73b
+SHA256: 3c03195ee5a74c74e66588c3b49d23a7739fd7b6d8f938880cce906a36b8721c
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_hw_api/tree/874fd0a086ca6231724d058389b78841bf86781d
+Description: The mrs_uav_hw_api package
+Xb-Build-Date: Sat, 28 Nov 2026 23:30:19 +0000
+
+Package: ros-jazzy-mrs-uav-managers
+Version: 2:2.0.0-0noble.20261128.234006~git.7f6d619.base.7d2ded47
+Architecture: amd64
+Maintainer: "klaxalk" <tomas.baca@fel.cvut.cz>
+Installed-Size: 25192
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, python3-uvicorn, ros-jazzy-backward-ros, ros-jazzy-builtin-interfaces, ros-jazzy-diagnostic-msgs, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-hw-api, ros-jazzy-mrs-uav-testing, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-rclpy, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-geometry-msgs, ros-jazzy-tf2-ros, ros-jazzy-visualization-msgs
+Filename: ./ros-jazzy-mrs-uav-managers_2.0.0-0noble.20261128.234006~git.7f6d619.base.7d2ded47_amd64.deb
+Size: 3520216
+MD5sum: 42b3f6be3cb1ce67913650a4a1217188
+SHA1: 78f480e2aabf92fc119054331e00abb07c2a5d30
+SHA256: 4b97103b1c4becb17e01320d883af7a31181b1e29099146e521c2f7b05e0e0fa
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_managers/tree/7f6d6195d035d9b88706098f37aa1d54c88d4e05
+Description: MRS UAV Managers
+Xb-Build-Date: Sat, 28 Nov 2026 23:49:25 +0000
+
+Package: ros-jazzy-mrs-uav-modules
+Version: 2:2.0.0-0noble.20261128.232838~git.8d8775f.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 41
+Depends: ros-jazzy-mrs-modules-msgs, ros-jazzy-mrs-rviz-plugins, ros-jazzy-mrs-serial, ros-jazzy-mrs-utils
+Filename: ./ros-jazzy-mrs-uav-modules_2.0.0-0noble.20261128.232838~git.8d8775f.base.7d2ded47_amd64.deb
+Size: 5138
+MD5sum: 75cb458e885c02d8fa05ee08617a49f2
+SHA1: 9ef92ca704812e182c17a036d85f592141b4a416
+SHA256: 19ee859823d6ba09eda6bec90278bdde7c1712e89103e3518bb928ca56c4d798
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_modules/tree/8d8775fa5632c15a6b9e81351b9086fb1c5d5d6b
+Description: The MRS UAV Modules metapackage
+Xb-Build-Date: Sat, 28 Nov 2026 23:28:42 +0000
+
+Package: ros-jazzy-mrs-uav-px4-api
+Version: 2:2.0.0-0noble.20261128.234029~git.9d79a35.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 3788
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 4.3), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), mrs-geographiclib-datasets, ros-jazzy-builtin-interfaces, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mavros, ros-jazzy-mavros-extras, ros-jazzy-mavros-msgs, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-hw-api, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-mrs-uav-px4-api_2.0.0-0noble.20261128.234029~git.9d79a35.base.7d2ded47_amd64.deb
+Size: 522380
+MD5sum: b215e9c13a598fc7ed225919a18bf388
+SHA1: 698a8fb18f561cf46dbf8367e5049a29bca7345d
+SHA256: 13282e956346e8c53692fd77fa72f460c6178ead1eb5c8c0b5e57b56dee53dcb
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_px4_api/tree/9d79a354058397604690e7effda420793bd22b44
+Description: PX4 API for MRS UAV System
+Xb-Build-Date: Sat, 28 Nov 2026 23:42:37 +0000
+
+Package: ros-jazzy-mrs-uav-state-estimators
+Version: 2:2.0.0-0noble.20261129.000014~git.9f0cfad.base.7d2ded47
+Architecture: amd64
+Maintainer: "klaxalk" <tomas.baca@fel.cvut.cz>
+Installed-Size: 9096
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, ros-jazzy-builtin-interfaces, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-managers, ros-jazzy-mrs-uav-testing, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-geometry-msgs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-mrs-uav-state-estimators_2.0.0-0noble.20261129.000014~git.9f0cfad.base.7d2ded47_amd64.deb
+Size: 1330186
+MD5sum: 3c2b29674940be8784bfac161fe4da10
+SHA1: 9809ad085e392b1312c30b85a15d9f3a5e46865d
+SHA256: d5e75af41df266d96b171d3cea48d1858f84d702d9906e0f250463255e51f14f
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_state_estimators/tree/9f0cfad71b5cfa7eb78c5d91d932036fedfea552
+Description: MRS UAV State Estimators
+Xb-Build-Date: Sun, 29 Nov 2026 00:06:29 +0000
+
+Package: ros-jazzy-mrs-uav-status
+Version: 2:3.0.0-0noble.20261128.231758~git.66ae449.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 2728
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libncurses6 (>= 6), libstdc++6 (>= 13.1), libtinfo6 (>= 6), libyaml-cpp0.8 (>= 0.7.0), libncurses-dev, ros-jazzy-backward-ros, ros-jazzy-builtin-interfaces, ros-jazzy-geometry-msgs, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-nav-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-std-msgs, ros-jazzy-tf2-geometry-msgs
+Filename: ./ros-jazzy-mrs-uav-status_3.0.0-0noble.20261128.231758~git.66ae449.base.7d2ded47_amd64.deb
+Size: 459352
+MD5sum: 11a2b0dddab72e564035095133f76ac0
+SHA1: 7cf8a7312410a328f9aaa888fc6f671146edfd25
+SHA256: b1c9d2a23b8643b37d02958f4ea09ff830f41c79989b3d78a4505700540c64f2
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_status/tree/66ae449e03d0a057a3ba37963fb3b0d4c779dbd1
+Description: The mrs_uav_status package
+Xb-Build-Date: Sat, 28 Nov 2026 23:19:25 +0000
+
+Package: ros-jazzy-mrs-uav-system
+Version: 2:2.0.0-0noble.20261129.004430~git.ef41189.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 41
+Depends: ros-jazzy-mrs-uav-core, ros-jazzy-mrs-uav-modules
+Filename: ./ros-jazzy-mrs-uav-system_2.0.0-0noble.20261129.004430~git.ef41189.base.7d2ded47_amd64.deb
+Size: 5088
+MD5sum: 0c80ce2f3f711dea9135b365e91638ea
+SHA1: c4124107d7879c812d5609a2b1da2dfee27708a0
+SHA256: 1499e9ade11ce8868c4c2706de4cc0f6c052ce497ecc3a8e6eae8e5b61e2d148
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_system/tree/ef41189e981fcfdbd7512db93f0bf6f936e2fa7b
+Description: The MRS UAV System metapackage
+Xb-Build-Date: Sun, 29 Nov 2026 00:44:36 +0000
+
+Package: ros-jazzy-mrs-uav-system-full
+Version: 2:2.0.0-0noble.20261129.004439~git.ef41189.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 43
+Depends: libomp-dev, ros-jazzy-depthai-ros, ros-jazzy-mrs-icm-imu-driver, ros-jazzy-mrs-octomap-mapping-planning, ros-jazzy-mrs-open-vins-core, ros-jazzy-mrs-point-lio-core, ros-jazzy-mrs-precise-landing, ros-jazzy-mrs-precise-landing-gazebo, ros-jazzy-mrs-realsense, ros-jazzy-mrs-robofly-core, ros-jazzy-mrs-uav-core, ros-jazzy-mrs-uav-deployment, ros-jazzy-mrs-uav-dji-tello-api, ros-jazzy-mrs-uav-flightforge-simulator, ros-jazzy-mrs-uav-gazebo-simulator, ros-jazzy-mrs-uav-modules, ros-jazzy-mrs-uav-px4-api, ros-jazzy-odin-ros-driver, ros-jazzy-ouster-ros
+Filename: ./ros-jazzy-mrs-uav-system-full_2.0.0-0noble.20261129.004439~git.ef41189.base.7d2ded47_amd64.deb
+Size: 5704
+MD5sum: 7df8871f6a905699b2ec52af5f6e1209
+SHA1: 6068cc8586f2662a209271397116d1a196a49d80
+SHA256: 098d8cfa9026da8a9e6ac659dcfb4cc7a3111b171a5f1ec1b8dff5ad02db238f
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_system/tree/ef41189e981fcfdbd7512db93f0bf6f936e2fa7b
+Description: The MRS UAV System Full metapackage
+Xb-Build-Date: Sun, 29 Nov 2026 00:44:45 +0000
+
+Package: ros-jazzy-mrs-uav-testing
+Version: 2:2.0.0-0noble.20261128.231707~git.83fe7dd.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 12946
+Depends: libyaml-cpp-dev, ros-jazzy-backward-ros, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-mrs-uav-testing_2.0.0-0noble.20261128.231707~git.83fe7dd.base.7d2ded47_amd64.deb
+Size: 544552
+MD5sum: d382e857e3215c7cd18cba929ff41037
+SHA1: c42e308c9ab687ffaa3b5ecd867ae1310fd4cc1e
+SHA256: be7ae4d4aa68bd28c588588b85de93bbda9cdc94daf753c0aad973483eafec49
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_testing/tree/83fe7dd2d5ce6f4136816c29547b103eea3fe3a4
+Description: mrs_uav_testing
+Xb-Build-Date: Sat, 28 Nov 2026 23:19:13 +0000
+
+Package: ros-jazzy-mrs-uav-trackers
+Version: 2:2.0.0-0noble.20261129.000010~git.4bdc683.base.7d2ded47
+Architecture: amd64
+Maintainer: "klaxalk" <tomas.baca@fel.cvut.cz>
+Installed-Size: 2428
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, ros-jazzy-builtin-interfaces, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-mpc-solvers, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-managers, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-sensor-msgs
+Filename: ./ros-jazzy-mrs-uav-trackers_2.0.0-0noble.20261129.000010~git.4bdc683.base.7d2ded47_amd64.deb
+Size: 574290
+MD5sum: f9fd45be3baac04598acff622e23a046
+SHA1: 721b02bdaf3b2056f9b8873886e270e977fb1fbb
+SHA256: 6b5b5615535e8d77359ad63118b31ec63f52c82fd809b3731ed0f997c79115ed
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_trackers/tree/4bdc6834186d6730caeecdf70a69a066bc445f61
+Description: MRS UAV Trackers
+Xb-Build-Date: Sun, 29 Nov 2026 00:01:34 +0000
+
+Package: ros-jazzy-mrs-uav-trajectory-generation
+Version: 2:2.0.0-0noble.20261128.232840~git.3a9d850.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 3375
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-nlopt (>= 2.4.2), ros-jazzy-backward-ros, ros-jazzy-builtin-interfaces, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-mrs-uav-testing, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-std-msgs, ros-jazzy-std-srvs
+Filename: ./ros-jazzy-mrs-uav-trajectory-generation_2.0.0-0noble.20261128.232840~git.3a9d850.base.7d2ded47_amd64.deb
+Size: 650664
+MD5sum: 3cbfe7771859426320d9513d44a4b928
+SHA1: 7236b1eae89ad5a8d9e7e9ffa5ea70810445f2f6
+SHA256: 4a41a4b85cb59d50bca2a28a590759ff2418bc055b03addf71459f1d35f4e85c
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_trajectory_generation/tree/3a9d85044568f47018d6812ffdbd91e8494eadcc
+Description: MRS UAV Trajectory Generation
+Xb-Build-Date: Sat, 28 Nov 2026 23:30:29 +0000
+
+Package: ros-jazzy-mrs-uav-trajectory-loader
+Version: 2:0.0.1-0noble.20261128.231730~git.afe49b1.base.7d2ded47
+Architecture: amd64
+Maintainer: "Afzal Ahmad" <afzal.ahmad@fel.cvut.cz>
+Installed-Size: 324
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-mrs-lib, ros-jazzy-mrs-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-std-srvs
+Filename: ./ros-jazzy-mrs-uav-trajectory-loader_0.0.1-0noble.20261128.231730~git.afe49b1.base.7d2ded47_amd64.deb
+Size: 94516
+MD5sum: b7dd5a0826edf94838632cfff3abfe1f
+SHA1: 999a46522ab84305ccbd090d5f0738394208550d
+SHA256: 60d7215cede835b721071d9d4a444064b19fa78d0ba5c9d613a10ff23e1ab700
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_trajectory_loader/tree/afe49b140a6d4366e5474e7e1f11efc22e2c5160
+Description: Minimal ROS2 trajectory loader as a component.
+Xb-Build-Date: Sat, 28 Nov 2026 23:17:54 +0000
+
+Package: ros-jazzy-mrs-uav-wifi-direct
+Version: 2:0.1.0-0noble.20261201.073134~git.cde876b.base.8a89bb32
+Architecture: amd64
+Maintainer: "Vojtech Vrba" <vrba.vojtech@fel.cvut.cz>
+Installed-Size: 2167
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libnl-3-200 (>= 3.2.7), libnl-genl-3-200 (>= 3.2.7), libpython3.12t64 (>= 3.12.1), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), mrs-uav-wifi-direct-support (>= 2.6.4), ros-jazzy-fastcdr, iproute2, iw, libnl-3-dev, libnl-genl-3-dev, libnl-route-3-dev, libssl-dev, libyaml-cpp-dev, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-nav-msgs, ros-jazzy-rclcpp, ros-jazzy-rosidl-default-runtime, ros-jazzy-std-msgs, systemd
+Filename: ./ros-jazzy-mrs-uav-wifi-direct_0.1.0-0noble.20261201.073134~git.cde876b.base.8a89bb32_amd64.deb
+Size: 399822
+MD5sum: 7b8a888302bbe0dc920469bb3f1936ce
+SHA1: 7917fcedd7ea6eeee6a2ab82b5f3cf2e7ab55648
+SHA256: bb8778dab35a28d7b5ca06e8769e648dd74cde60e8529837961f16c7864b3c2b
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_uav_wifi_direct/tree/cde876baa0797ec363933523201410a5eee5d853
+Description: Share ROS 2 topics between MRS UAVs over Wi-Fi Direct and QUIC.
+Xb-Build-Date: Tue, 01 Dec 2026 07:32:31 +0000
+
+Package: ros-jazzy-mrs-utils
+Version: 2:2.0.0-0noble.20261128.231716~git.7faed85.base.7d2ded47
+Architecture: amd64
+Maintainer: "Tomas Baca" <tomas.baca@fel.cvut.cz>
+Installed-Size: 41
+Depends: ros-jazzy-builtin-interfaces, ros-jazzy-mrs-odometry-republisher, ros-jazzy-mrs-tf-connector, ros-jazzy-mrs-tf-mirror, ros-jazzy-mrs-tf-reconfigure
+Filename: ./ros-jazzy-mrs-utils_2.0.0-0noble.20261128.231716~git.7faed85.base.7d2ded47_amd64.deb
+Size: 5144
+MD5sum: e8deb1e49d81dafd3fe1f60669d64674
+SHA1: 95814cd90f18984b433a8968d5e3ed5a960444d5
+SHA256: 5417915a2cfe46f3da0138a7786a707b8660c0401ae006dd78bd4895a73b7517
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_utils/tree/7faed85a0df2f1d50a5419a9c60c93a8972d7348
+Description: MRS Utils
+Xb-Build-Date: Sat, 28 Nov 2026 23:17:22 +0000
+
+Package: ros-jazzy-mrs-vins-imu-filter
+Version: 2:2.0.0-0noble.20261128.231614~git.0692f40.base.7d2ded47
+Architecture: amd64
+Maintainer: "Vaclav Pritzl" <pritzvac@fel.cvut.cz>
+Installed-Size: 717
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-geometry-msgs, ros-jazzy-mrs-lib, ros-jazzy-nav-msgs, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-std-msgs, ros-jazzy-tf2, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-mrs-vins-imu-filter_2.0.0-0noble.20261128.231614~git.0692f40.base.7d2ded47_amd64.deb
+Size: 174530
+MD5sum: 4d7926ddcf7132c8e0785e8de3393baa
+SHA1: c5f455867baf8a59376f4d334afb5a58077f2868
+SHA256: ffb1d8872bc073ac906ce90500a2c78d9dd003462771d8102abfdca1be88ae26
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_vins_imu_filter/tree/0692f40b73186b1f88712c7636731e7d6071b4bf
+Description: The mrs_vins_imu_filter package
+Xb-Build-Date: Sat, 28 Nov 2026 23:16:35 +0000
+
+Package: ros-jazzy-mrs-vins-republisher
+Version: 2:0.0.0-0noble.20261128.231708~git.e7b0de0.base.7d2ded47
+Architecture: amd64
+Maintainer: "Jan Bednar" <bednaj14@fel.cvut.cz>
+Installed-Size: 797
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liborocos-kdl1.5 (>= 1.5.1), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-geometry-msgs, ros-jazzy-mrs-lib, ros-jazzy-nav-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-tf2, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-mrs-vins-republisher_0.0.0-0noble.20261128.231708~git.e7b0de0.base.7d2ded47_amd64.deb
+Size: 185006
+MD5sum: 67235cb1e9c647fe5fa2b3ba1129b787
+SHA1: 42f89a65a65af6b76975a06c6f650578b4cc8a1d
+SHA256: 8843543785ad8b66131a06eaa29240f655d981a4b66c504c83a108ba537ec60f
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/mrs_vins_republisher/tree/e7b0de0f0969f23cdae01dfb575b55ef3613d9b2
+Description: The mrs_vins_republisher package
+Xb-Build-Date: Sat, 28 Nov 2026 23:17:51 +0000
+
+Package: ros-jazzy-nlopt
+Version: 2:2.4.2-0noble.20261128.222021~git.c145d18.base.ee22276b
+Architecture: arm64
+Maintainer: "Steven G. Johnson" <stevenj@alum.mit.edu>
+Installed-Size: 1684
+Depends: libc6 (>= 2.29), libgcc-s1 (>= 3.0), ros-jazzy-rclcpp
+Filename: ./ros-jazzy-nlopt_2.4.2-0noble.20261128.222021~git.c145d18.base.ee22276b_arm64.deb
+Size: 225652
+MD5sum: f0f1669073acf2c138b7bb9b86813cd0
+SHA1: bcc6f0e6639a08007dfba9c566b68a097c13c2df
+SHA256: 3cb12db408f044f69e1e30ebf91b9c1082131b5737448dcef1ec975c39c11718
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/nlopt_ros/tree/c145d182abf28498c4aa06dff8251653d923a7c7
+Description: nlopt ros wrapper
+Xb-Build-Date: Sat, 28 Nov 2026 22:20:43 +0000
+
+Package: ros-jazzy-nlopt
+Version: 2:2.4.2-0noble.20261129.220344~git.c145d18.base.7d2ded47
+Architecture: amd64
+Maintainer: "Steven G. Johnson" <stevenj@alum.mit.edu>
+Installed-Size: 1724
+Depends: libc6 (>= 2.29), libgcc-s1 (>= 3.0), ros-jazzy-rclcpp
+Filename: ./ros-jazzy-nlopt_2.4.2-0noble.20261129.220344~git.c145d18.base.7d2ded47_amd64.deb
+Size: 231426
+MD5sum: f44f1c1d79b073a10da71b8c625f0df6
+SHA1: 59dde69073309cf320beecf607095150884d6b6b
+SHA256: 31ae4347fa567f688decdac9e24cb103dc7f81b41344912ea732634fae9ff9da
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/nlopt_ros/tree/c145d182abf28498c4aa06dff8251653d923a7c7
+Description: nlopt ros wrapper
+Xb-Build-Date: Sun, 29 Nov 2026 22:04:09 +0000
+
+Package: ros-jazzy-octomap-msgs
+Version: 2:2.0.1-0noble.20261128.222040~git.50eece2.base.ee22276b
+Architecture: arm64
+Maintainer: "Wolfgang Merkt" <opensource@wolfgangmerkt.com>
+Installed-Size: 1802
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 5.2), ros-jazzy-fastcdr, ros-jazzy-geometry-msgs, ros-jazzy-rosidl-default-runtime, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-octomap-msgs_2.0.1-0noble.20261128.222040~git.50eece2.base.ee22276b_arm64.deb
+Size: 123920
+MD5sum: 1d563f7e8c1889c2b5241dac17eaf38a
+SHA1: 2f17aa5fc09b63fe5dc532798dacb015a62493ee
+SHA256: 788305759902725c09c4d28b777ac932f14ae10590acaf95017907d7f4dd86cc
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/octomap_ros/tree/fb217f107b59ef8948c8d2f2bc018fe22348a989
+Description: This package provides messages and serializations / conversion for the OctoMap library.
+ This ROS2 version is based on version 0.3.3 of the ROS1 package.
+Xb-Build-Date: Sat, 28 Nov 2026 22:21:16 +0000
+
+Package: ros-jazzy-octomap-msgs
+Version: 2:2.0.1-0noble.20261129.220330~git.50eece2.base.7d2ded47
+Architecture: amd64
+Maintainer: "Wolfgang Merkt" <opensource@wolfgangmerkt.com>
+Installed-Size: 1443
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 5.2), ros-jazzy-fastcdr, ros-jazzy-geometry-msgs, ros-jazzy-rosidl-default-runtime, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-octomap-msgs_2.0.1-0noble.20261129.220330~git.50eece2.base.7d2ded47_amd64.deb
+Size: 125442
+MD5sum: 6002c39808fa18a099714ba893eb4085
+SHA1: fed9fc851e0921b6a49a0f5b9eaa0315dea42ab9
+SHA256: 605d1b18ba7966986884dc4643a02df0b40b6f9fd0efceab89868605245a13a5
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/octomap_ros/tree/fb217f107b59ef8948c8d2f2bc018fe22348a989
+Description: This package provides messages and serializations / conversion for the OctoMap library.
+ This ROS2 version is based on version 0.3.3 of the ROS1 package.
+Xb-Build-Date: Sun, 29 Nov 2026 22:03:59 +0000
+
+Package: ros-jazzy-octomap-ros
+Version: 2:0.4.4-0noble.20261128.222119~git.638592f.base.ee22276b
+Architecture: arm64
+Maintainer: "Wolfgang Merkt" <opensource@wolfgangmerkt.com>
+Installed-Size: 129
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), liboctomap-dev, ros-jazzy-octomap-msgs, ros-jazzy-sensor-msgs, ros-jazzy-tf2
+Filename: ./ros-jazzy-octomap-ros_0.4.4-0noble.20261128.222119~git.638592f.base.ee22276b_arm64.deb
+Size: 15044
+MD5sum: aa561a92969c6b8cfc3fcb8e7f947e29
+SHA1: fae0238fb93a3ed4310b67be21eaf03cd64df185
+SHA256: 4b0bc1bf6f03ce43075eaadb335780f7a917c0dbb153b625c11455e6c3edea5a
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/octomap_ros/tree/fb217f107b59ef8948c8d2f2bc018fe22348a989
+Description: octomap_ros provides conversion functions between ROS and OctoMap's native types.
+ This enables a convenvient use of the octomap package in ROS.
+Xb-Build-Date: Sat, 28 Nov 2026 22:21:26 +0000
+
+Package: ros-jazzy-octomap-ros
+Version: 2:0.4.4-0noble.20261129.220508~git.638592f.base.7d2ded47
+Architecture: amd64
+Maintainer: "Wolfgang Merkt" <opensource@wolfgangmerkt.com>
+Installed-Size: 81
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), liboctomap-dev, ros-jazzy-octomap-msgs, ros-jazzy-sensor-msgs, ros-jazzy-tf2
+Filename: ./ros-jazzy-octomap-ros_0.4.4-0noble.20261129.220508~git.638592f.base.7d2ded47_amd64.deb
+Size: 15154
+MD5sum: 2e316c26939a05a0af664ee47bcda3bd
+SHA1: 8e3407f6f384bcb19a3084ff1dfa159b875086b0
+SHA256: 3aa7e01decc4fe2cda22b2c670355b784503ef3d7e42d4f7518565195de71e1b
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/octomap_ros/tree/fb217f107b59ef8948c8d2f2bc018fe22348a989
+Description: octomap_ros provides conversion functions between ROS and OctoMap's native types.
+ This enables a convenvient use of the octomap package in ROS.
+Xb-Build-Date: Sun, 29 Nov 2026 22:05:17 +0000
+
+Package: ros-jazzy-octomap-rviz-plugins
+Version: 2:2.1.1-0noble.20261128.222129~git.62ea089.base.ee22276b
+Architecture: arm64
+Maintainer: "Armin Hornung" <armin@hornung.io>
+Installed-Size: 1236
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liboctomap1.9t64 (>= 1.9.7+dfsg), libqt5core5t64 (>= 5.5.0), libstdc++6 (>= 13.1), ros-jazzy-rviz-ogre-vendor, liboctomap-dev, libqt5gui5t64, libqt5widgets5t64, qtbase5-dev, ros-jazzy-octomap-msgs, ros-jazzy-rclcpp, ros-jazzy-rviz-common, ros-jazzy-rviz-default-plugins, ros-jazzy-rviz-rendering
+Filename: ./ros-jazzy-octomap-rviz-plugins_2.1.1-0noble.20261128.222129~git.62ea089.base.ee22276b_arm64.deb
+Size: 271558
+MD5sum: 1da2e88b042a56649af6f9fc268ee053
+SHA1: 5e4e0169b129e1091923ecd4e0420e2aa3c19c3b
+SHA256: 2c52e5ed62f6ec7653a925d2229b6dc26a20fa0fa24c18f93c0184707b32ccbd
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/octomap_ros/tree/fb217f107b59ef8948c8d2f2bc018fe22348a989
+Description: A set of plugins for displaying occupancy information decoded from binary octomap messages.
+Xb-Build-Date: Sat, 28 Nov 2026 22:23:10 +0000
+
+Package: ros-jazzy-octomap-rviz-plugins
+Version: 2:2.1.1-0noble.20261129.220403~git.62ea089.base.7d2ded47
+Architecture: amd64
+Maintainer: "Armin Hornung" <armin@hornung.io>
+Installed-Size: 1191
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), liboctomap1.9t64 (>= 1.9.7+dfsg), libqt5core5t64 (>= 5.15.1), libstdc++6 (>= 13.1), ros-jazzy-rviz-ogre-vendor, liboctomap-dev, libqt5gui5t64, libqt5widgets5t64, qtbase5-dev, ros-jazzy-octomap-msgs, ros-jazzy-rclcpp, ros-jazzy-rviz-common, ros-jazzy-rviz-default-plugins, ros-jazzy-rviz-rendering
+Filename: ./ros-jazzy-octomap-rviz-plugins_2.1.1-0noble.20261129.220403~git.62ea089.base.7d2ded47_amd64.deb
+Size: 281278
+MD5sum: feee13f8e0c2b52d380d7fe80801f684
+SHA1: d839871316b92c776d4b450296e337780c88f3cf
+SHA256: 7559185e717c6655d02c3491d1438a15218ecee6610458e2536a25b2edf2daf3
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/octomap_ros/tree/fb217f107b59ef8948c8d2f2bc018fe22348a989
+Description: A set of plugins for displaying occupancy information decoded from binary octomap messages.
+Xb-Build-Date: Sun, 29 Nov 2026 22:05:05 +0000
+
+Package: ros-jazzy-odin-ros-driver
+Version: 2:0.0.1-0noble.20260706.174804~git.73a66d4.base.19b296da
+Architecture: arm64
+Maintainer: "rlk" <oliveiratang@manifoldtech.cn>
+Installed-Size: 6979
+Depends: libatomic1 (>= 4.8), libboost-atomic1.83.0 (>= 1.83.0), libboost-filesystem1.83.0 (>= 1.83.0), libboost-iostreams1.83.0 (>= 1.83.0), libboost-serialization1.83.0 (>= 1.83.0), libboost-system1.83.0 (>= 1.83.0), libc6 (>= 2.38), libflann1.9 (>= 1.9.2+dfsg), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.3.1), libglew2.2 (>= 2.2.0-4build1), libgomp1 (>= 4.2.1), libjsoncpp25 (>= 1.9.5), liblttng-ust-common1t64 (>= 2.13.0), liblttng-ust1t64 (>= 2.13.0), liblz4-1 (>= 0.0~r113), libopencv-calib3d406t64 (>= 4.6.0+dfsg), libopencv-contrib406t64 (>= 4.6.0+dfsg), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-dnn406t64 (>= 4.6.0+dfsg), libopencv-features2d406t64 (>= 4.6.0+dfsg), libopencv-flann406t64 (>= 4.6.0+dfsg), libopencv-highgui406t64 (>= 4.6.0+dfsg), libopencv-imgcodecs406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libopencv-ml406t64 (>= 4.6.0+dfsg), libopencv-objdetect406t64 (>= 4.6.0+dfsg), libopencv-photo406t64 (>= 4.6.0+dfsg), libopencv-shape406t64 (>= 4.6.0+dfsg), libopencv-stitching406t64 (>= 4.6.0+dfsg), libopencv-superres406t64 (>= 4.6.0+dfsg), libopencv-video406t64 (>= 4.6.0+dfsg), libopencv-videoio406t64 (>= 4.6.0+dfsg), libopencv-videostab406t64 (>= 4.6.0+dfsg), libopencv-viz406t64 (>= 4.6.0+dfsg), libopenni0t64 (>= 1.5.4.0+dfsg), libopenni2-0 (>= 2.2.0.33+dfsg), liborocos-kdl1.5 (>= 1.5.1), libpcl-apps1.14 (>= 1.14.0+dfsg), libpcl-common1.14 (>= 1.14.0+dfsg), libpcl-features1.14 (>= 1.14.0+dfsg), libpcl-filters1.14 (>= 1.14.0+dfsg), libpcl-io1.14 (>= 1.14.0+dfsg), libpcl-kdtree1.14 (>= 1.14.0+dfsg), libpcl-keypoints1.14 (>= 1.14.0+dfsg), libpcl-ml1.14 (>= 1.14.0+dfsg), libpcl-octree1.14 (>= 1.14.0+dfsg), libpcl-outofcore1.14 (>= 1.14.0+dfsg), libpcl-people1.14 (>= 1.14.0+dfsg), libpcl-recognition1.14 (>= 1.14.0+dfsg), libpcl-registration1.14 (>= 1.14.0+dfsg), libpcl-sample-consensus1.14 (>= 1.14.0+dfsg), libpcl-search1.14 (>= 1.14.0+dfsg), libpcl-segmentation1.14 (>= 1.14.0+dfsg), libpcl-stereo1.14 (>= 1.14.0+dfsg), libpcl-surface1.14 (>= 1.14.0+dfsg), libpcl-tracking1.14 (>= 1.14.0+dfsg), libpcl-visualization1.14 (>= 1.14.0+dfsg), libpng16-16t64 (>= 1.6.2), libpython3.12t64 (>= 3.12.1), libqhull-r8.0 (>= 2020.1), libqt5core5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5opengl5t64 (>= 5.0.2), libqt5widgets5t64 (>= 5.0.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), libtbb12 (>= 2021.11.0), libusb-1.0-0 (>= 2:1.0.21), libvtk9.1t64 (>= 9.1.0+really9.1.0+dfsg2), libvtk9.1t64-qt (>= 9.1.0+really9.1.0+dfsg2), libx11-6, libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-fastcdr, zlib1g (>= 1:1.1.4), ros-jazzy-ament-index-cpp, ros-jazzy-cv-bridge, ros-jazzy-geometry-msgs, ros-jazzy-image-transport, ros-jazzy-message-filters, ros-jazzy-nav-msgs, ros-jazzy-pcl-conversions, ros-jazzy-rclcpp, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-tf2, ros-jazzy-tf2-geometry-msgs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-odin-ros-driver_0.0.1-0noble.20260706.174804~git.73a66d4.base.19b296da_arm64.deb
+Size: 964472
+MD5sum: 4934e94cf6cb5fc517cc08d63e8391b1
+SHA1: daedbe4a0095de59b2368929929dc363b3faf698
+SHA256: 64fa228b89c22c5e82492c20cf9c919241e0240dda414451381065c9d1846fd7
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/odin_ros_driver/tree/73a66d4da9e40cc951deadb89d94fa487a7199b1
+Description: ROS2 driver for Odin sensor
+Xb-Build-Date: Mon, 06 Jul 2026 17:53:04 +0000
+
+Package: ros-jazzy-odin-ros-driver
+Version: 2:0.0.1-0noble.20261128.231333~git.b40d0b8.base.7d2ded47
+Architecture: amd64
+Maintainer: "rlk" <oliveiratang@manifoldtech.cn>
+Installed-Size: 7694
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-imgcodecs406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libopencv-stitching406t64 (>= 4.6.0+dfsg), libpcl-common1.14 (>= 1.14.0+dfsg), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 13.1), libusb-1.0-0 (>= 2:1.0.21), libyaml-cpp0.8 (>= 0.7.0), ros-jazzy-fastcdr, ros-jazzy-ament-index-cpp, ros-jazzy-cv-bridge, ros-jazzy-geometry-msgs, ros-jazzy-image-transport, ros-jazzy-message-filters, ros-jazzy-mrs-lib, ros-jazzy-nav-msgs, ros-jazzy-pcl-conversions, ros-jazzy-rclcpp, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-tf2, ros-jazzy-tf2-geometry-msgs, ros-jazzy-tf2-ros, usbutils
+Filename: ./ros-jazzy-odin-ros-driver_0.0.1-0noble.20261128.231333~git.b40d0b8.base.7d2ded47_amd64.deb
+Size: 1124558
+MD5sum: 8e06f68da6557d0fa541b0214a1e45ee
+SHA1: 479e3660958de6b98492dbfbbbce227307fa689a
+SHA256: 7b43d4fea84fcc344f65bac8dd1b9b3152ef3a29f26fb224bfd1a29eeae41ab6
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/odin_ros_driver/tree/b40d0b82aa39946144d212a89e4bd6bac7dd12aa
+Description: ROS2 driver for Odin sensor
+Xb-Build-Date: Sat, 28 Nov 2026 23:16:26 +0000
+
+Package: ros-jazzy-ouster-ros
+Version: 2:0.13.11-0noble.20261128.221900~git.82b2aed.base.ee22276b
+Architecture: arm64
+Maintainer: "ouster developers" <oss@ouster.io>
+Installed-Size: 8658
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libcurl4t64 (>= 7.16.2), libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 4.5), libjsoncpp25 (>= 1.9.5), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-imgcodecs406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libopencv-stitching406t64 (>= 4.6.0+dfsg), libspdlog1.12-fmt9, libstdc++6 (>= 13.1), curl, libcurl4-openssl-dev, libspdlog-dev, libtins-dev, net-tools, nmap, ros-jazzy-cv-bridge, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-ouster-sensor-msgs, ros-jazzy-pcl-conversions, ros-jazzy-pcl-ros, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-ouster-ros_0.13.11-0noble.20261128.221900~git.82b2aed.base.ee22276b_arm64.deb
+Size: 1362742
+MD5sum: f7b0c271e9a6436b5d2f89e25da81663
+SHA1: 2e4826a10ada4a23d486a20ec10deb5a33d5c746
+SHA256: 7de4024faa9a6934c1dd00445c47cfbb1620e7d9000495c5e04965f7905f9d2f
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/ouster-ros/tree/82b2aed427dfd7919d599c7d39109c7a386576d6
+Description: Ouster ROS2 driver
+Xb-Build-Date: Sat, 28 Nov 2026 22:25:49 +0000
+
+Package: ros-jazzy-ouster-ros
+Version: 2:0.13.11-0noble.20261129.220521~git.82b2aed.base.7d2ded47
+Architecture: amd64
+Maintainer: "ouster developers" <oss@ouster.io>
+Installed-Size: 8671
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libcurl4t64 (>= 7.16.2), libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.3.1), libjsoncpp25 (>= 1.9.5), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-imgcodecs406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libopencv-stitching406t64 (>= 4.6.0+dfsg), libspdlog1.12-fmt9, libstdc++6 (>= 13.1), curl, libcurl4-openssl-dev, libspdlog-dev, libtins-dev, net-tools, nmap, ros-jazzy-cv-bridge, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-ouster-sensor-msgs, ros-jazzy-pcl-conversions, ros-jazzy-pcl-ros, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rclcpp-lifecycle, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-ouster-ros_0.13.11-0noble.20261129.220521~git.82b2aed.base.7d2ded47_amd64.deb
+Size: 1453824
+MD5sum: 8f4b33d575fb41c437485de10e16dd71
+SHA1: 764fb370be91dc334473b070017a7c5311232f5e
+SHA256: dbfd7477e223151151d232e769acf009e28b27fa23bad73c5aa735d1ca089553
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/ouster-ros/tree/82b2aed427dfd7919d599c7d39109c7a386576d6
+Description: Ouster ROS2 driver
+Xb-Build-Date: Sun, 29 Nov 2026 22:09:36 +0000
+
+Package: ros-jazzy-ouster-sensor-msgs
+Version: 2:0.12.2-0noble.20261128.221812~git.82b2aed.base.ee22276b
+Architecture: arm64
+Maintainer: "ouster developers" <oss@ouster.io>
+Installed-Size: 2123
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 5.2), ros-jazzy-fastcdr, ros-jazzy-rosidl-default-runtime, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-ouster-sensor-msgs_0.12.2-0noble.20261128.221812~git.82b2aed.base.ee22276b_arm64.deb
+Size: 133120
+MD5sum: 93a4d9c4957a68ac67fd6898b07c0b0e
+SHA1: ccb7029bcbd047533f37f1eb4c7e2fc7f0e6860c
+SHA256: 7d402cef8d3b83aac3ec3dc987754b7d614b5054f988901ca72080134e27338b
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/ouster-ros/tree/82b2aed427dfd7919d599c7d39109c7a386576d6
+Description: ouster_ros message and service definitions
+Xb-Build-Date: Sat, 28 Nov 2026 22:18:50 +0000
+
+Package: ros-jazzy-ouster-sensor-msgs
+Version: 2:0.12.2-0noble.20261129.220446~git.82b2aed.base.7d2ded47
+Architecture: amd64
+Maintainer: "ouster developers" <oss@ouster.io>
+Installed-Size: 1797
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 5.2), ros-jazzy-fastcdr, ros-jazzy-rosidl-default-runtime, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-ouster-sensor-msgs_0.12.2-0noble.20261129.220446~git.82b2aed.base.7d2ded47_amd64.deb
+Size: 133534
+MD5sum: 8095baa396a2c432fac7c4fcfe1d1fc4
+SHA1: c259b3ea47bc03e38840889f70dcfdbb47a44e57
+SHA256: 1096c69d0877197653982fd817a31da75fe9acbee56e37205720575507145688
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/ouster-ros/tree/82b2aed427dfd7919d599c7d39109c7a386576d6
+Description: ouster_ros message and service definitions
+Xb-Build-Date: Sun, 29 Nov 2026 22:05:13 +0000
+
+Package: ros-jazzy-ov-core
+Version: 2:2.7.0-0noble.20261128.221953~git.1ea53fc.base.ee22276b
+Architecture: arm64
+Maintainer: "Patrick Geneva" <pgeneva@udel.edu>
+Installed-Size: 1391
+Depends: libboost-filesystem1.83.0 (>= 1.83.0), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libopencv-calib3d406t64 (>= 4.6.0+dfsg), libopencv-contrib406t64 (>= 4.6.0+dfsg), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-features2d406t64 (>= 4.6.0+dfsg), libopencv-highgui406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libopencv-stitching406t64 (>= 4.6.0+dfsg), libopencv-video406t64 (>= 4.6.0+dfsg), libopencv-videoio406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1), libboost-all-dev, libeigen3-dev, libopencv-contrib-dev, libopencv-dev, ros-jazzy-cv-bridge, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-ov-core_2.7.0-0noble.20261128.221953~git.1ea53fc.base.ee22276b_arm64.deb
+Size: 489074
+MD5sum: c32e32604bcc1207377df4213528966e
+SHA1: 4192d13da8c36f708916440d543503fc5be21022
+SHA256: 90d4d1b6afa944c4b3e780bad37f44b293024a1a7fe21ecb3eca646a7e1360ff
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/open_vins/tree/1ea53fcf077011ac8ddd12e426bc1523958ab31f
+Description: Core algorithms for visual-inertial navigation algorithms.
+Xb-Build-Date: Sat, 28 Nov 2026 22:23:12 +0000
+
+Package: ros-jazzy-ov-core
+Version: 2:2.7.0-0noble.20261129.220501~git.1ea53fc.base.7d2ded47
+Architecture: amd64
+Maintainer: "Patrick Geneva" <pgeneva@udel.edu>
+Installed-Size: 1575
+Depends: libboost-filesystem1.83.0 (>= 1.83.0), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libopencv-calib3d406t64 (>= 4.6.0+dfsg), libopencv-contrib406t64 (>= 4.6.0+dfsg), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-features2d406t64 (>= 4.6.0+dfsg), libopencv-highgui406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libopencv-stitching406t64 (>= 4.6.0+dfsg), libopencv-video406t64 (>= 4.6.0+dfsg), libopencv-videoio406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1), libboost-all-dev, libeigen3-dev, libopencv-contrib-dev, libopencv-dev, ros-jazzy-cv-bridge, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-ov-core_2.7.0-0noble.20261129.220501~git.1ea53fc.base.7d2ded47_amd64.deb
+Size: 508046
+MD5sum: 2b9e1c8ab7b08a2be82375ffe2f0ed73
+SHA1: 16751fb9833fb2549d401e6d7cbb6e29395ad286
+SHA256: fe51f9459a8f45c18bc6283c92395862a07c0349bc6775742f623863d6df83ff
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/open_vins/tree/1ea53fcf077011ac8ddd12e426bc1523958ab31f
+Description: Core algorithms for visual-inertial navigation algorithms.
+Xb-Build-Date: Sun, 29 Nov 2026 22:07:18 +0000
+
+Package: ros-jazzy-ov-data
+Version: 2:2.7.0-0noble.20261128.222316~git.1ea53fc.base.ee22276b
+Architecture: arm64
+Maintainer: "Patrick Geneva" <pgeneva@udel.edu>
+Installed-Size: 41
+Filename: ./ros-jazzy-ov-data_2.7.0-0noble.20261128.222316~git.1ea53fc.base.ee22276b_arm64.deb
+Size: 5190
+MD5sum: 1a3ac64410c5a265287f2158fc574674
+SHA1: a86e09007f1c450dd70c8fc0b997970283510ff4
+SHA256: c144cf2aa7c3c44c84417c7ef512a20fbc94b38ad7c3c033572c6466ae812b9b
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/open_vins/tree/1ea53fcf077011ac8ddd12e426bc1523958ab31f
+Description: Data for the OpenVINS project, mostly just groundtruth files...
+Xb-Build-Date: Sat, 28 Nov 2026 22:23:19 +0000
+
+Package: ros-jazzy-ov-data
+Version: 2:2.7.0-0noble.20261129.220722~git.1ea53fc.base.7d2ded47
+Architecture: amd64
+Maintainer: "Patrick Geneva" <pgeneva@udel.edu>
+Installed-Size: 41
+Filename: ./ros-jazzy-ov-data_2.7.0-0noble.20261129.220722~git.1ea53fc.base.7d2ded47_amd64.deb
+Size: 5174
+MD5sum: e14078dafcee6415147f6136642cc4aa
+SHA1: c9f74cc9ec1492d044bceb547c8496588439febf
+SHA256: 1dafa6ce6d7a5a02cca4093b75e0f4e0a17c1122399ce1f5d3464fba4172cbca
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/open_vins/tree/1ea53fcf077011ac8ddd12e426bc1523958ab31f
+Description: Data for the OpenVINS project, mostly just groundtruth files...
+Xb-Build-Date: Sun, 29 Nov 2026 22:07:26 +0000
+
+Package: ros-jazzy-ov-eval
+Version: 2:2.7.0-0noble.20261128.222323~git.1ea53fc.base.ee22276b
+Architecture: arm64
+Maintainer: "Patrick Geneva" <pgeneva@udel.edu>
+Installed-Size: 1239
+Depends: libboost-filesystem1.83.0 (>= 1.83.0), libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 13.1), libboost-all-dev, libeigen3-dev, ros-jazzy-ov-core, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-ov-eval_2.7.0-0noble.20261128.222323~git.1ea53fc.base.ee22276b_arm64.deb
+Size: 280934
+MD5sum: 97110c45e88fae543093dc2950c04f8c
+SHA1: 865a57c5cc87af4d091719beb50bf06439142e07
+SHA256: e98f879d3a27ac41815f1f484fd9a320a02cd8be0400e5c77e2f1cca69fffddf
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/open_vins/tree/1ea53fcf077011ac8ddd12e426bc1523958ab31f
+Description: Evaluation methods and scripts for visual-inertial odometry systems.
+Xb-Build-Date: Sat, 28 Nov 2026 22:25:28 +0000
+
+Package: ros-jazzy-ov-eval
+Version: 2:2.7.0-0noble.20261129.221030~git.1ea53fc.base.7d2ded47
+Architecture: amd64
+Maintainer: "Patrick Geneva" <pgeneva@udel.edu>
+Installed-Size: 1063
+Depends: libboost-filesystem1.83.0 (>= 1.83.0), libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 13.1), libboost-all-dev, libeigen3-dev, ros-jazzy-ov-core, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-ov-eval_2.7.0-0noble.20261129.221030~git.1ea53fc.base.7d2ded47_amd64.deb
+Size: 290094
+MD5sum: 6d7a0326117de3a954e5722d7ae7993a
+SHA1: 6e40749c8b0f121fadc4f282d15283af89c39eee
+SHA256: 546af722a24921c7ebe99723a99618d2ec4abd90e9b6bc923183f4788edfc773
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/open_vins/tree/1ea53fcf077011ac8ddd12e426bc1523958ab31f
+Description: Evaluation methods and scripts for visual-inertial odometry systems.
+Xb-Build-Date: Sun, 29 Nov 2026 22:11:32 +0000
+
+Package: ros-jazzy-ov-init
+Version: 2:2.7.0-0noble.20261128.222542~git.1ea53fc.base.ee22276b
+Architecture: arm64
+Maintainer: "Patrick Geneva" <pgeneva@udel.edu>
+Installed-Size: 1446
+Depends: libboost-filesystem1.83.0 (>= 1.83.0), libc6 (>= 2.34), libceres4t64 (>= 2.2.0+dfsg), libgcc-s1 (>= 3.3.1), libgoogle-glog0v6t64 (>= 0.6.0), libopencv-calib3d406t64 (>= 4.6.0+dfsg), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-stitching406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1), libboost-all-dev, libceres-dev, libeigen3-dev, libopencv-contrib-dev, libopencv-dev, ros-jazzy-cv-bridge, ros-jazzy-ov-core, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-ov-init_2.7.0-0noble.20261128.222542~git.1ea53fc.base.ee22276b_arm64.deb
+Size: 512494
+MD5sum: b622b0a15c13fafcfea66b4df779519b
+SHA1: e561d4d775a436c9b107d4b3d538821fcde51376
+SHA256: 42637e0279aee8e1b6452239dba9d8f9bfb67c21a2cee21c2d207ec892fdb107
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/open_vins/tree/1ea53fcf077011ac8ddd12e426bc1523958ab31f
+Description: Initialization package which handles static and dynamic initialization.
+Xb-Build-Date: Sat, 28 Nov 2026 22:30:14 +0000
+
+Package: ros-jazzy-ov-init
+Version: 2:2.7.0-0noble.20261129.220739~git.1ea53fc.base.7d2ded47
+Architecture: amd64
+Maintainer: "Patrick Geneva" <pgeneva@udel.edu>
+Installed-Size: 1714
+Depends: libboost-filesystem1.83.0 (>= 1.83.0), libc6 (>= 2.34), libceres4t64 (>= 2.2.0+dfsg), libgcc-s1 (>= 4.0), libgoogle-glog0v6t64 (>= 0.6.0), libopencv-calib3d406t64 (>= 4.6.0+dfsg), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-stitching406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1), libboost-all-dev, libceres-dev, libeigen3-dev, libopencv-contrib-dev, libopencv-dev, ros-jazzy-cv-bridge, ros-jazzy-ov-core, ros-jazzy-rclcpp
+Filename: ./ros-jazzy-ov-init_2.7.0-0noble.20261129.220739~git.1ea53fc.base.7d2ded47_amd64.deb
+Size: 559538
+MD5sum: 32ab5267905f6f977980360cd2fe2ba5
+SHA1: 962a420fbbbbc0be8b380aa6975358dde3b3c916
+SHA256: 3e3aec45017c3be28fd0e9173cacdc44743576e880581c0f3a7d62c7539ed9ca
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/open_vins/tree/1ea53fcf077011ac8ddd12e426bc1523958ab31f
+Description: Initialization package which handles static and dynamic initialization.
+Xb-Build-Date: Sun, 29 Nov 2026 22:10:26 +0000
+
+Package: ros-jazzy-ov-msckf
+Version: 2:2.7.0-0noble.20261128.223017~git.1ea53fc.base.ee22276b
+Architecture: arm64
+Maintainer: "Patrick Geneva" <pgeneva@udel.edu>
+Installed-Size: 13466
+Depends: libboost-filesystem1.83.0 (>= 1.83.0), libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 4.5), libopencv-calib3d406t64 (>= 4.6.0+dfsg), libopencv-contrib406t64 (>= 4.6.0+dfsg), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-features2d406t64 (>= 4.6.0+dfsg), libopencv-imgcodecs406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libopencv-stitching406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1), libboost-all-dev, libceres-dev, libeigen3-dev, libopencv-contrib-dev, libopencv-dev, ros-jazzy-cv-bridge, ros-jazzy-geometry-msgs, ros-jazzy-image-transport, ros-jazzy-nav-msgs, ros-jazzy-ov-core, ros-jazzy-ov-init, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-geometry-msgs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-ov-msckf_2.7.0-0noble.20261128.223017~git.1ea53fc.base.ee22276b_arm64.deb
+Size: 4003406
+MD5sum: d9d9948659fcf07933b0981b9ad68532
+SHA1: f67f5342a54784585ec71e496a18478d5bab437c
+SHA256: f0384665354d6d79dbbda81646abb1df6fff7cd5f069d47f7f0cd31c3c45fcdd
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/open_vins/tree/1ea53fcf077011ac8ddd12e426bc1523958ab31f
+Description: Implementation of a type-based error-state Kalman filter.
+Xb-Build-Date: Sat, 28 Nov 2026 22:41:33 +0000
+
+Package: ros-jazzy-ov-msckf
+Version: 2:2.7.0-0noble.20261129.221135~git.1ea53fc.base.7d2ded47
+Architecture: amd64
+Maintainer: "Patrick Geneva" <pgeneva@udel.edu>
+Installed-Size: 13926
+Depends: libboost-filesystem1.83.0 (>= 1.83.0), libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libopencv-calib3d406t64 (>= 4.6.0+dfsg), libopencv-contrib406t64 (>= 4.6.0+dfsg), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-features2d406t64 (>= 4.6.0+dfsg), libopencv-imgcodecs406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libopencv-stitching406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1), libboost-all-dev, libceres-dev, libeigen3-dev, libopencv-contrib-dev, libopencv-dev, ros-jazzy-cv-bridge, ros-jazzy-geometry-msgs, ros-jazzy-image-transport, ros-jazzy-nav-msgs, ros-jazzy-ov-core, ros-jazzy-ov-init, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-tf2-geometry-msgs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-ov-msckf_2.7.0-0noble.20261129.221135~git.1ea53fc.base.7d2ded47_amd64.deb
+Size: 4028370
+MD5sum: f630e657408459af1371eabdd96cf00e
+SHA1: 53fa2287dc8c9b8b731ea098f63095b7d27019cb
+SHA256: 8b451971ae12b98be3c826d226e338d2cb9360ffc9a44b4d99d5e147f21122f1
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/open_vins/tree/1ea53fcf077011ac8ddd12e426bc1523958ab31f
+Description: Implementation of a type-based error-state Kalman filter.
+Xb-Build-Date: Sun, 29 Nov 2026 22:18:03 +0000
+
+Package: ros-jazzy-point-lio
+Version: 2:2.0.0-0noble.20261128.232810~git.e7ff034.base.7d2ded47
+Architecture: amd64
+Maintainer: "claydergc" <dev@livoxtech.com>
+Installed-Size: 2338
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libgomp1 (>= 4.9), libpcl-common1.14 (>= 1.14.0+dfsg), libpcl-filters1.14 (>= 1.14.0+dfsg), libstdc++6 (>= 13.1), libyaml-cpp0.8 (>= 0.7.0), libeigen3-dev, ros-jazzy-backward-ros, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-livox-ros-driver2, ros-jazzy-mrs-lib, ros-jazzy-nav-msgs, ros-jazzy-pcl-ros, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-tf2-ros
+Filename: ./ros-jazzy-point-lio_2.0.0-0noble.20261128.232810~git.e7ff034.base.7d2ded47_amd64.deb
+Size: 522354
+MD5sum: b350f64ada31ac17657f0a1c3e9c34f3
+SHA1: 94a0cc3c4b1ea1886eba3a97dedf1c85ac6f65ab
+SHA256: 0739fdf9cd06b50bfbc1351c5c558f3f2a8d4695b1e3d969ea2da62003c78e77
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/point-lio/tree/e7ff034328b263ab92b06252d91acba1dd969b6d
+Description: PointLIO
+Xb-Build-Date: Sat, 28 Nov 2026 23:29:52 +0000
+
+Package: ros-jazzy-px4
+Version: 1.17.0
+Architecture: arm64
+Maintainer: Tomas Baca <tomas.baca@fel.cvut.cz>
+Filename: ./ros-jazzy-px4_1.17.0_arm64.deb
+Size: 27503584
+MD5sum: 72820c2f400a45d649f591581ff548a4
+SHA1: c71e6cbbddbd5827468d5eacd1ddd2d3f6706118
+SHA256: a9f260209195f5c327a1499dfe793f19d02e76d25e88ecd8bc9a50f3d6003b6d
+Homepage: https://github.com/ctu-mrs/px4_firmware/tree/311bf4ebb95bb92f16606c793398839d94c147be
+Description: PX4
+Xb-Build-Date: Sun, 29 Nov 2026 20:52:00 +0000
+
+Package: ros-jazzy-px4
+Version: 1.17.0
+Architecture: amd64
+Maintainer: Tomas Baca <tomas.baca@fel.cvut.cz>
+Filename: ./ros-jazzy-px4_1.17.0_amd64.deb
+Size: 27927374
+MD5sum: 998c12ef9a06ccba29844d31feefd7a5
+SHA1: 3eb4b7b0b341f2e1869ded351e49324fbf37a472
+SHA256: d5782375253cd3e45977b0662402e58ce947ee8cf866e679b1ce8002d7956f70
+Homepage: https://github.com/ctu-mrs/px4_firmware/tree/311bf4ebb95bb92f16606c793398839d94c147be
+Description: PX4
+Xb-Build-Date: Sun, 29 Nov 2026 20:12:31 +0000
+
+Package: ros-jazzy-pylon-ros2-camera-component
+Version: 2:1.1.0-0noble.20261128.224723~git.d846ac3.base.7d2ded47
+Architecture: amd64
+Maintainer: "Francois Picard" <fpi@teknologisk.dk>
+Installed-Size: 4243
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-flann406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1), pylon (>= 26.08.1-deb0), codemeter, pylon-supplementary-package-for-blaze, ros-jazzy-camera-info-manager, ros-jazzy-cv-bridge, ros-jazzy-diagnostic-updater, ros-jazzy-image-geometry, ros-jazzy-image-transport, ros-jazzy-pcl-ros, ros-jazzy-pylon-ros2-camera-interfaces, ros-jazzy-rclcpp, ros-jazzy-rclcpp-action, ros-jazzy-rclcpp-components, ros-jazzy-rcutils, ros-jazzy-sensor-msgs
+Filename: ./ros-jazzy-pylon-ros2-camera-component_1.1.0-0noble.20261128.224723~git.d846ac3.base.7d2ded47_amd64.deb
+Size: 780602
+MD5sum: 272b00ac50ea9c36977f3949f8cdbe04
+SHA1: 57890f599d0a5354a1a476c7b985e9f67f22e5cf
+SHA256: 593e7c6c56cf64f3b9fe2e6681e27903fc06137e36f37351ef45e6812982801e
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/pylon-ros-camera/tree/d846ac38dd639bcf036b8871da75cf6ef9aa0789
+Description: Proprietary ROS2 Package for Basler Cameras using the the Pylon API.
+ Supports DART, USB3 and GigE cameras.
+Xb-Build-Date: Sat, 28 Nov 2026 22:48:57 +0000
+
+Package: ros-jazzy-pylon-ros2-camera-interfaces
+Version: 2:1.1.0-0noble.20261128.224425~git.d846ac3.base.7d2ded47
+Architecture: amd64
+Maintainer: "Francois Picard" <fpi@teknologisk.dk>
+Installed-Size: 12455
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 11), ros-jazzy-fastcdr, ros-jazzy-action-msgs, ros-jazzy-builtin-interfaces, ros-jazzy-rosidl-default-runtime, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs
+Filename: ./ros-jazzy-pylon-ros2-camera-interfaces_1.1.0-0noble.20261128.224425~git.d846ac3.base.7d2ded47_amd64.deb
+Size: 708302
+MD5sum: ec4c02963c5a8abc350614f3806eb228
+SHA1: b0129dfc3a9c04ff6fc54f49024cc26853fbae03
+SHA256: d90082cf7025d95b124fe8be45d0dfcea2f6483b286129849d638fcaa5cb56af
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/pylon-ros-camera/tree/d846ac38dd639bcf036b8871da75cf6ef9aa0789
+Description: Interface package from the pylon_camera package.
+ Contains message, service and action definitions of the pylon_camera interface.
+Xb-Build-Date: Sat, 28 Nov 2026 22:45:43 +0000
+
+Package: ros-jazzy-pylon-ros2-camera-wrapper
+Version: 2:1.1.0-0noble.20261128.224901~git.d846ac3.base.7d2ded47
+Architecture: amd64
+Maintainer: "Francois Picard" <fpi@teknologisk.dk>
+Installed-Size: 802
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libopencv-core406t64 (>= 4.6.0+dfsg), libopencv-flann406t64 (>= 4.6.0+dfsg), libopencv-highgui406t64 (>= 4.6.0+dfsg), libopencv-imgproc406t64 (>= 4.6.0+dfsg), libstdc++6 (>= 13.1), ros-jazzy-cv-bridge, ros-jazzy-image-geometry, ros-jazzy-pylon-ros2-camera-component, ros-jazzy-rclcpp, ros-jazzy-rclcpp-components, ros-jazzy-rcutils
+Filename: ./ros-jazzy-pylon-ros2-camera-wrapper_1.1.0-0noble.20261128.224901~git.d846ac3.base.7d2ded47_amd64.deb
+Size: 153536
+MD5sum: ffe8227ec2151cf3a8ba2fb679ae3421
+SHA1: 38c46eeb52f9a6df889b8f26cd5429e9a22e8f1f
+SHA256: ea66f9d8ceefad00e07972a7fb500e301dc22cf4f7329e1b6901913a0285486c
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/pylon-ros-camera/tree/d846ac38dd639bcf036b8871da75cf6ef9aa0789
+Description: Wrapper loading pylon_ros2_camera component in a single process
+Xb-Build-Date: Sat, 28 Nov 2026 22:49:36 +0000
+
+Package: ros-jazzy-rmw-zenoh-cpp
+Version: 2:0.2.13-0noble.20261128.223110~git.17c88a5.base.ee22276b
+Architecture: arm64
+Maintainer: "Yadunund" <yadunund@openrobotics.org>
+Installed-Size: 673
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-fastcdr, ros-jazzy-ament-index-cpp, ros-jazzy-rcpputils, ros-jazzy-rcutils, ros-jazzy-rmw, ros-jazzy-rosidl-typesupport-fastrtps-c, ros-jazzy-rosidl-typesupport-fastrtps-cpp, ros-jazzy-tracetools, ros-jazzy-zenoh-cpp-vendor
+Filename: ./ros-jazzy-rmw-zenoh-cpp_0.2.13-0noble.20261128.223110~git.17c88a5.base.ee22276b_arm64.deb
+Size: 186080
+MD5sum: d715bba1df36534a44aec9368adbd27d
+SHA1: d528750b62ffa30dc7df7b49a3657960361e71f9
+SHA256: 1fee702577077c89c8919861b2f92f51c305115ca1e62b220f1ef706413af808
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/rmw_zenoh/tree/17c88a5cf077711e2411219ce69514d1d7fcd88a
+Description: A ROS 2 middleware implementation using zenoh-cpp
+Xb-Build-Date: Sat, 28 Nov 2026 22:32:19 +0000
+
+Package: ros-jazzy-rmw-zenoh-cpp
+Version: 2:0.2.13-0noble.20261129.222103~git.17c88a5.base.7d2ded47
+Architecture: amd64
+Maintainer: "Yadunund" <yadunund@openrobotics.org>
+Installed-Size: 653
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-fastcdr, ros-jazzy-ament-index-cpp, ros-jazzy-rcpputils, ros-jazzy-rcutils, ros-jazzy-rmw, ros-jazzy-rosidl-typesupport-fastrtps-c, ros-jazzy-rosidl-typesupport-fastrtps-cpp, ros-jazzy-tracetools, ros-jazzy-zenoh-cpp-vendor
+Filename: ./ros-jazzy-rmw-zenoh-cpp_0.2.13-0noble.20261129.222103~git.17c88a5.base.7d2ded47_amd64.deb
+Size: 196916
+MD5sum: 8e667aa887ebcb3b25f1f0ae80f673bb
+SHA1: 2c6b3de0399e59c0b73677fd983ae68a42f4bbde
+SHA256: e0585884703132367abd4f64b7fe8af0463a36d96871e9c08b975c7e6c00dcfb
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/rmw_zenoh/tree/17c88a5cf077711e2411219ce69514d1d7fcd88a
+Description: A ROS 2 middleware implementation using zenoh-cpp
+Xb-Build-Date: Sun, 29 Nov 2026 22:21:42 +0000
+
+Package: ros-jazzy-test-rmw-zenoh-cpp
+Version: 2:0.2.13-0noble.20261128.223249~git.17c88a5.base.ee22276b
+Architecture: arm64
+Maintainer: "Yuyuan" <yu-yuan.yuan@zettascale.tech>
+Installed-Size: 41
+Filename: ./ros-jazzy-test-rmw-zenoh-cpp_0.2.13-0noble.20261128.223249~git.17c88a5.base.ee22276b_arm64.deb
+Size: 5292
+MD5sum: c6c98cbd1dcc201914be2b65faf09c5b
+SHA1: ab546f989a1a5fc9041b300ca15c047c4981c19a
+SHA256: 5a7b3e5a2e8e9c624a7d17186a0dae316e671ec07593b21d6fd1555aa1f1c5f9
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/rmw_zenoh/tree/17c88a5cf077711e2411219ce69514d1d7fcd88a
+Description: Test package for rmw_zenoh_cpp that uses rclcpp
+Xb-Build-Date: Sat, 28 Nov 2026 22:32:53 +0000
+
+Package: ros-jazzy-test-rmw-zenoh-cpp
+Version: 2:0.2.13-0noble.20261129.222145~git.17c88a5.base.7d2ded47
+Architecture: amd64
+Maintainer: "Yuyuan" <yu-yuan.yuan@zettascale.tech>
+Installed-Size: 41
+Filename: ./ros-jazzy-test-rmw-zenoh-cpp_0.2.13-0noble.20261129.222145~git.17c88a5.base.7d2ded47_amd64.deb
+Size: 5292
+MD5sum: 71f2b568dfc8726b9089a96ac1d7496e
+SHA1: 9ecc5ad9f2a4fb8733c81323f5849b13cef240ef
+SHA256: a5c6a6a58a47977ff8c3d464d56304d532665bbe60b8055b68ef714f8da10f6a
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/rmw_zenoh/tree/17c88a5cf077711e2411219ce69514d1d7fcd88a
+Description: Test package for rmw_zenoh_cpp that uses rclcpp
+Xb-Build-Date: Sun, 29 Nov 2026 22:21:50 +0000
+
+Package: ros-jazzy-zenoh-cpp-vendor
+Version: 2:0.2.13-0noble.20261128.221835~git.17c88a5.base.ee22276b
+Architecture: arm64
+Maintainer: "Yadunund" <yadunund@openrobotics.org>
+Installed-Size: 52499
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Filename: ./ros-jazzy-zenoh-cpp-vendor_0.2.13-0noble.20261128.221835~git.17c88a5.base.ee22276b_arm64.deb
+Size: 10821376
+MD5sum: 43cbfbcaee71a7c502b3a0d6ac9ee52a
+SHA1: 98e5bae8710fe3c1b3b118af7edd606d62278259
+SHA256: af52125641f663532bed2ff797274a934bfedabc45e065c2eebd325d4932cf36
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/rmw_zenoh/tree/17c88a5cf077711e2411219ce69514d1d7fcd88a
+Description: Vendor pkg to install zenoh-cpp
+Xb-Build-Date: Sat, 28 Nov 2026 22:30:57 +0000
+
+Package: ros-jazzy-zenoh-cpp-vendor
+Version: 2:0.2.13-0noble.20261129.220350~git.17c88a5.base.7d2ded47
+Architecture: amd64
+Maintainer: "Yadunund" <yadunund@openrobotics.org>
+Installed-Size: 52738
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Filename: ./ros-jazzy-zenoh-cpp-vendor_0.2.13-0noble.20261129.220350~git.17c88a5.base.7d2ded47_amd64.deb
+Size: 10926092
+MD5sum: 60e6c468796aa603891d6fe93254ab9f
+SHA1: 046c91034a45d6fe90e8448845f594f094e86b40
+SHA256: 827128dd66d5293fd6cff7ed694dfb82716a885e54b1447ea42cc681ad507709
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/rmw_zenoh/tree/17c88a5cf077711e2411219ce69514d1d7fcd88a
+Description: Vendor pkg to install zenoh-cpp
+Xb-Build-Date: Sun, 29 Nov 2026 22:20:20 +0000
+
+Package: ros-jazzy-zenoh-security-tools
+Version: 2:0.2.13-0noble.20261128.223227~git.17c88a5.base.ee22276b
+Architecture: arm64
+Maintainer: "Alejandro Hernanadez" <alejandro@openrobotics.org>
+Installed-Size: 239
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-rcpputils, ros-jazzy-rcutils, ros-jazzy-rmw-dds-common, ros-jazzy-tinyxml2-vendor, ros-jazzy-zenoh-cpp-vendor
+Filename: ./ros-jazzy-zenoh-security-tools_0.2.13-0noble.20261128.223227~git.17c88a5.base.ee22276b_arm64.deb
+Size: 77402
+MD5sum: 96055db7ae1ebaa3fc4821c6b6cb12ef
+SHA1: e55c471a8b351f4ac1e4ba200d1155a823e99a09
+SHA256: ec04af6106480866c3c05c277db60ba989780ebf2e08d7736cad74086d00e790
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/rmw_zenoh/tree/17c88a5cf077711e2411219ce69514d1d7fcd88a
+Description: This package generates config files to enforce security with Zenoh
+Xb-Build-Date: Sat, 28 Nov 2026 22:32:46 +0000
+
+Package: ros-jazzy-zenoh-security-tools
+Version: 2:0.2.13-0noble.20261129.222041~git.17c88a5.base.7d2ded47
+Architecture: amd64
+Maintainer: "Alejandro Hernanadez" <alejandro@openrobotics.org>
+Installed-Size: 259
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-rcpputils, ros-jazzy-rcutils, ros-jazzy-rmw-dds-common, ros-jazzy-tinyxml2-vendor, ros-jazzy-zenoh-cpp-vendor
+Filename: ./ros-jazzy-zenoh-security-tools_0.2.13-0noble.20261129.222041~git.17c88a5.base.7d2ded47_amd64.deb
+Size: 83314
+MD5sum: d6a6d83e3e3245878b58bd7b7bcecda9
+SHA1: 8a674a6e902e85f6ff4ded9b5360f7e9a56cc337
+SHA256: 518945062344014b086ac23ab9b54e4c09ce532d839afa4edb0f66baa6e164a9
+Section: misc
+Priority: optional
+Homepage: https://github.com/ctu-mrs/rmw_zenoh/tree/17c88a5cf077711e2411219ce69514d1d7fcd88a
+Description: This package generates config files to enforce security with Zenoh
+Xb-Build-Date: Sun, 29 Nov 2026 22:21:00 +0000
+
