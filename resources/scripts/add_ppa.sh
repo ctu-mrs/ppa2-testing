@@ -20,6 +20,6 @@ fi
 ARCH=$(dpkg-architecture -qDEB_HOST_ARCH)
 sudo curl -s --compressed --retry 4 --retry-all-errors -o /etc/ros/rosdep/sources.list.d/ctu-mrs-testing.list "https://ctu-mrs.github.io/ppa2-testing/ctu-mrs-$ARCH.list"
 curl -s --compressed --retry 4 --retry-all-errors https://ctu-mrs.github.io/ppa2-testing/add_sources_ppa.sh | bash
-rosdep $DISTRO update
+for i in 1 2 3 4; do rosdep $DISTRO update && break; [ $i -lt 4 ] || exit 1; echo "$0: rosdep update failed, retrying"; sleep 5; done
 
 echo "$0: Finished adding MRS ROS2 Testing PPA repository"
