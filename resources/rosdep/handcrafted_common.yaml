@@ -25,6 +25,9 @@ px4:
 libcamera_ros:
   ubuntu: [ros-jazzy-libcamera-ros]
 
+mrs_libcamera:
+  ubuntu: [ros-jazzy-mrs-libcamera]
+
 # glslang-tools: Provides glslangValidator to validate and compile GLSL shaders for GPU acceleration.
 glslang-tools:
   ubuntu: [glslang-tools]
