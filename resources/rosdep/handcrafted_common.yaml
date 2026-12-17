@@ -21,10 +21,7 @@ livox-sdk2:
 px4:
   ubuntu: [ros-jazzy-px4]
 
-# libcamera_ros is build using a custom script outside of the bloom pipeline
-libcamera_ros:
-  ubuntu: [ros-jazzy-libcamera-ros]
-
+# mrs_libcamera is built using a custom script outside of the bloom pipeline
 mrs_libcamera:
   ubuntu: [ros-jazzy-mrs-libcamera]
 
