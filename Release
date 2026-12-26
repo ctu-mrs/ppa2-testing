@@ -1,0 +1,19 @@
+Date: Sat, 26 Dec 2026 05:04:45 +0000
+Label: testing
+Origin: ctu-mrs
+MD5Sum:
+ 1fd932bacb0cef8bc5a78735655173ed           159081 Packages
+ b51e730930d2082981efbac6ce8dcf18            32960 Packages.gz
+ 64ba13b18ceded87454b0560119015be               69 Release
+SHA1:
+ a89115255e374b0168bb94cb56da7f089a2deaa7           159081 Packages
+ 3b790cedc359a2dfa55337ed4390677d708bddd4            32960 Packages.gz
+ 6b6757ee13f1feb574ffa571192a07ae041c31c3               69 Release
+SHA256:
+ c84965b6806207ec59f014323e17678b1c96eea90f7b255d9a032b5fc923a6e6           159081 Packages
+ e98dd5a15c42ac7f83975773cde54f19058eaa0536552e9aba89bbd92d786c74            32960 Packages.gz
+ acc97f93e85b71f85666470e2d212523b1822969f7e1e133eb550a83f833a942               69 Release
+SHA512:
+ e3fa2aea9082770ca5d245201f31fbe6f5e7cc23a2208281b6ad4b2710ace32d727d57c0b4181836cfeeebea0c3958eef87d2cedfba87d34d639b7f2efb8a94b           159081 Packages
+ 75fb165f416be1cc02600ea22db4e468dda6f9c9469bcf814e61e13977ce72c969369267151075ff6869c94c374ddad5c6eef2b769753a32c0cbc7df959dc2f4            32960 Packages.gz
+ aab7a521a91fb556a2daae267ec790d265d6bb41b9a55bb4070bdc1baaff78ab0ecbd5ad4a6eb4902b6c82c6b37181e924cea9dd51a351db3385ea8411f0b768               69 Release
