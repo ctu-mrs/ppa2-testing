@@ -1,0 +1,19 @@
+Date: Sat, 02 Jan 2027 05:22:33 +0000
+Label: testing
+Origin: ctu-mrs
+MD5Sum:
+ cad44d5fd29850db2773cc953c8f3abc           159053 Packages
+ b46d084500f4cf2f0cd8a526912c2bad            33083 Packages.gz
+ 74c1f05516b2b4b239c99155be13290d               69 Release
+SHA1:
+ a83ad1317be6fc217a033da93f415508419a9675           159053 Packages
+ ad9ca7ee21907cf3fcce7db2035d4e4e7b65a502            33083 Packages.gz
+ a2d0258164422d3e94250dcd2868c3199eba5501               69 Release
+SHA256:
+ 0c93b9e829202b2f0a0914f67bf076eab7e0ac3e453f0bbfdc5132f2b653b793           159053 Packages
+ 1cc78e6595dbe316d1e4857fb1f7113a37bd5da59a0bb414cbf76b4e335cb4fa            33083 Packages.gz
+ 62d71419585acce91f4e4606fab4cedeca5b96fbb7aa5e391c77d44164305b5c               69 Release
+SHA512:
+ a2ef55baa969dad22b902319045ce8fb166b59983c9637226c8aa9a0a31ba105b5e84fa3b450d2e0f8f2f8d42daedd043936e466ed7778f6354ef3a7dd2a57a0           159053 Packages
+ c5ea36c405076cb478fca0cac8df6772ba2d938a2dbe8b9e137d9df81ec93349e684845d1482b09979b2756419747cb932e58540ef4fb09fdfb28a514414e3c0            33083 Packages.gz
+ cd0507abaa4f82bcc53753507d95cde4426f08a0c1a88aa577f91d36c3c83ac0ffc737240f74f2b006c6f2397591ce9f817a6ced0fb64863740cd5176117c354               69 Release
